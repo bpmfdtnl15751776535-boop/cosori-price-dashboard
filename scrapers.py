@@ -83,6 +83,7 @@ class Product:
     seller_id: str = ""
     seller_url: str = ""
     seller_type: str = ""
+    image_url: str = ""
     fetched_at: str = field(default_factory=now_str)
 
     def to_dict(self) -> dict[str, Any]:
@@ -342,6 +343,7 @@ def scrape_yandex(pages: int = 1) -> list[Product]:
                     price=to_rub(row.get("price")), original_price=None,
                     url=url if url.startswith("http") else urljoin("https://market.yandex.ru", url),
                     seller_id=bid, seller_url=seller_url,
+                    image_url=(row.get("image") or ""),
                     note="到手价为搜索页展示价；店铺名来自搜索页商家 ID" if bid
                          else "到手价为搜索页展示价；未识别店铺",
                 ))
@@ -374,6 +376,7 @@ def scrape_yandex(pages: int = 1) -> list[Product]:
                     price=price, original_price=None,
                     url=url if url.startswith("http") else urljoin("https://market.yandex.ru", url),
                     seller_id=bid, seller_url=seller_url,
+                    image_url=(obj.get("image") or ""),
                     note="到手价为搜索页展示价；店铺名来自搜索页商家 ID" if bid
                          else "到手价为搜索页展示价；未识别店铺",
                 ))
@@ -430,6 +433,24 @@ def _wb_request(session: requests.Session, url: str, params: dict) -> Any | None
     return None
 
 
+def _first_image_url(item: dict) -> str:
+    """兼容 WB 搜索接口几种图片字段写法。"""
+    raw = item.get("image") or item.get("images") or []
+    if isinstance(raw, str):
+        return raw
+    if isinstance(raw, dict):
+        raw = [raw]
+    for entry in raw if isinstance(raw, list) else []:
+        if isinstance(entry, str):
+            return entry
+        if isinstance(entry, dict):
+            url = (entry.get("url") or entry.get("u") or entry.get("big")
+                   or entry.get("small") or "")
+            if url:
+                return url
+    return ""
+
+
 def scrape_wildberries(pages: int = 2, proxy: str | None = None) -> list[Product]:
     """优先走 WB 内部 JSON 接口；被反爬拦截时可回退到浏览器方案。"""
     session = requests.Session()
@@ -465,6 +486,7 @@ def scrape_wildberries(pages: int = 2, proxy: str | None = None) -> list[Product
                 shop=item.get("supplier") or item.get("brand") or "未标注",
                 price=price, original_price=orig,
                 url=f"https://www.wildberries.ru/catalog/{nm}/detail.aspx",
+                image_url=_first_image_url(item),
             ))
         time.sleep(1)
 
@@ -526,12 +548,18 @@ def _scrape_wb_browser(proxy: str | None) -> list[Product]:
                 if not nm or "cosori" not in title.lower() or not is_airfryer(title):
                     continue
                 prices = re.findall(r"([\d\u00a0\u2009 ]+)\s*₽", text)
+                img = card.query_selector("img")
+                img_url = ""
+                if img:
+                    img_url = (img.get_attribute("src") or img.get_attribute("data-src")
+                               or img.get_attribute("srcset") or "").split(" ")[0]
                 out.append(Product(
                     platform="wildberries", platform_cn="Wildberries", title=title[:180],
                     model=extract_models(title), shop="见商品页",
                     price=to_rub(prices[0]) if prices else None,
                     original_price=to_rub(prices[1]) if len(prices) > 1 else None,
-                    url=href or f"https://www.wildberries.ru/catalog/{nm}/detail.aspx"))
+                    url=href or f"https://www.wildberries.ru/catalog/{nm}/detail.aspx",
+                    image_url=img_url))
 
             # 尝试在已通过验证的页面上下文里取供应商（店铺）名称
             if out:
@@ -643,9 +671,13 @@ def _parse_ozon_json(data: dict) -> list[Product]:
             if not link:
                 link = f"https://www.ozon.ru/product/{row.get('id') or ''}/"
             shop = row.get("shopName") or row.get("seller") or (row.get("brand") or {}).get("name") if isinstance(row.get("brand"), dict) else row.get("shopName") or row.get("seller") or ""
+            image_url = row.get("image") or row.get("imageUrl") or ""
+            if isinstance(image_url, dict):
+                image_url = image_url.get("url") or ""
             out.append(Product(platform="ozon", platform_cn="Ozon", title=title,
                                model=extract_models(title), shop=shop or "见商品页",
-                               price=price, original_price=orig, url=link))
+                               price=price, original_price=orig, url=link,
+                               image_url=image_url))
     return out
 
 
