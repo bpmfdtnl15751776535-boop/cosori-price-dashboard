@@ -5,7 +5,7 @@
 ## 运行
 
 ```bash
-python -m pip install requests beautifulsoup4 lxml playwright
+python -m pip install -r requirements.txt
 python scraper.py
 ```
 
@@ -63,6 +63,7 @@ Ozon 在当前网络下返回 403 重定向循环，需在 `--proxy` 中提供�
 - `model`：从标题中提取的型号（如 `DC112`、`CP158`、`DC601`、`P585S`）
 - `shop`：店铺/卖家名称；三家平台的搜索结果页都不公开卖家名，统一标记为“见商品页”。
   若需要精确店铺名，可在生成的页面点击商品链接进入商品页查看，或接入带卖家字段的付费数据源
+- `image_url`：商品主图地址
 - `status`：`ok` / `blocked` / `error`
 
 平台接口随时可能调整；若解析失败，优先检查 `data/products.json` 中对应平台的 `note` 字段。
