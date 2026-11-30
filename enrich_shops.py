@@ -14,7 +14,7 @@ import time
 from pathlib import Path
 
 import requests
-from scrapers import Product, playwright_proxy
+from scrapers import Product, playwright_proxy, classify_seller
 from scraper import render_html
 
 ROOT = Path(__file__).resolve().parent
@@ -117,6 +117,9 @@ def main() -> int:
             r["seller_url"] = f"https://www.wildberries.ru/seller/{sid}"
             r["note"] = "到手价为 WB Кошельком 价"
             filled += 1
+    # 店铺名变了，卖家类型需要重算，否则数据文件/飞书表格仍保留旧的"其他卖家"
+    for r in rows:
+        r["seller_type"] = classify_seller(Product(**r))
     d["count"] = len(rows)
     DATA.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
     render_html([Product(**r) for r in rows], d["generated_at"])
