@@ -1,8 +1,7 @@
 {
   "query": "COSORI 空气炸锅",
-  "generated_at": "2026-11-27 09:58:14 MSK",
-  "generated_iso": "2026-11-27T07:00:53.589313+00:00",
-  "count": 54,
+  "generated_at": "2026-11-30 04:08:27 MSK",
+  "count": 52,
   "products": [
     {
       "platform": "wildberries",
@@ -10,15 +9,16 @@
       "title": "Аэрогриль Dual Blaze Twin Fry CAF-TF102S, 10 л COSORI",
       "model": "TF102S",
       "shop": "Smart Mall",
-      "price": 21815.0,
-      "original_price": 47016.0,
+      "price": 21830.0,
+      "original_price": 47049.0,
       "url": "https://www.wildberries.ru/catalog/466264790/detail.aspx",
       "status": "ok",
-      "note": "",
-      "seller_id": "",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "1385227",
       "seller_url": "https://www.wildberries.ru/seller/1385227",
       "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 09:58:39 MSK"
+      "image_url": "https://basket-26.wildberries.cn/vol4662/part466264/466264790/images/c516x688/1.webp?picsUpdate=0",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
     },
     {
       "platform": "wildberries",
@@ -26,31 +26,16 @@
       "title": "Аэрогриль Turbo Tower Pro Smart CAF-DC113S, 10,8 л COSORI",
       "model": "DC113S",
       "shop": "Smart Mall",
-      "price": 26320.0,
-      "original_price": 53936.0,
+      "price": 26339.0,
+      "original_price": 53974.0,
       "url": "https://www.wildberries.ru/catalog/850250137/detail.aspx",
       "status": "ok",
-      "note": "",
-      "seller_id": "",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "1385227",
       "seller_url": "https://www.wildberries.ru/seller/1385227",
       "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 09:58:39 MSK"
-    },
-    {
-      "platform": "wildberries",
-      "platform_cn": "Wildberries",
-      "title": "Аэрогриль CAF-R901, 2 отделения, 8,5 л COSORI",
-      "model": "R901",
-      "shop": "Smart Mall",
-      "price": 15442.0,
-      "original_price": 37121.0,
-      "url": "https://www.wildberries.ru/catalog/466255431/detail.aspx",
-      "status": "ok",
-      "note": "",
-      "seller_id": "",
-      "seller_url": "https://www.wildberries.ru/seller/1385227",
-      "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 09:58:40 MSK"
+      "image_url": "https://basket-38.wildberries.cn/vol8502/part850250/850250137/images/c516x688/1.webp?picsUpdate=0",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
     },
     {
       "platform": "wildberries",
@@ -58,15 +43,16 @@
       "title": "Аэрогриль Turbo Tower Pro air fryer CAF-DC112, 10,8 л COSORI",
       "model": "DC112",
       "shop": "Smart Mall",
-      "price": 23495.0,
-      "original_price": 54389.0,
+      "price": 23512.0,
+      "original_price": 54427.0,
       "url": "https://www.wildberries.ru/catalog/912367172/detail.aspx",
       "status": "ok",
-      "note": "",
-      "seller_id": "",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "1385227",
       "seller_url": "https://www.wildberries.ru/seller/1385227",
       "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 09:58:40 MSK"
+      "image_url": "https://basket-39.wildberries.cn/vol9123/part912367/912367172/images/c516x688/1.webp?picsUpdate=0",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
     },
     {
       "platform": "wildberries",
@@ -74,15 +60,16 @@
       "title": "Аэрогриль электрический CAF-P585S, 6.4 л, Wi-Fi COSORI",
       "model": "P585S",
       "shop": "Smart Mall",
-      "price": 14776.0,
-      "original_price": 30784.0,
+      "price": 14342.0,
+      "original_price": 30805.0,
       "url": "https://www.wildberries.ru/catalog/497558041/detail.aspx",
       "status": "ok",
-      "note": "",
-      "seller_id": "",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "1385227",
       "seller_url": "https://www.wildberries.ru/seller/1385227",
       "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 09:58:40 MSK"
+      "image_url": "https://basket-27.wildberries.cn/vol4975/part497558/497558041/images/c516x688/1.webp?picsUpdate=0",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
     },
     {
       "platform": "wildberries",
@@ -90,31 +77,16 @@
       "title": "АэрогрильCAF-P652, 6,2 л, напоминанием о встряхивании COSORI",
       "model": "P652",
       "shop": "Smart Mall",
-      "price": 11660.0,
-      "original_price": 24705.0,
+      "price": 11317.0,
+      "original_price": 24722.0,
       "url": "https://www.wildberries.ru/catalog/466243775/detail.aspx",
       "status": "ok",
-      "note": "",
-      "seller_id": "",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "1385227",
       "seller_url": "https://www.wildberries.ru/seller/1385227",
       "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 09:58:40 MSK"
-    },
-    {
-      "platform": "wildberries",
-      "platform_cn": "Wildberries",
-      "title": "Аэрогриль CAF-DC601, 6 л, 5 скоростей вращения вентилятора COSORI",
-      "model": "DC601",
-      "shop": "Smart Mall",
-      "price": 12292.0,
-      "original_price": 25610.0,
-      "url": "https://www.wildberries.ru/catalog/850309808/detail.aspx",
-      "status": "ok",
-      "note": "",
-      "seller_id": "",
-      "seller_url": "https://www.wildberries.ru/seller/1385227",
-      "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 09:58:40 MSK"
+      "image_url": "https://basket-26.wildberries.cn/vol4662/part466243/466243775/images/c516x688/1.webp?picsUpdate=0",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
     },
     {
       "platform": "wildberries",
@@ -122,15 +94,16 @@
       "title": "Аэрогриль электрический CP158-AF 5,5 л, 11 программ COSORI",
       "model": "CP158",
       "shop": "TechHub",
-      "price": 9150.0,
+      "price": 8875.0,
       "original_price": 14286.0,
       "url": "https://www.wildberries.ru/catalog/1721219145/detail.aspx",
       "status": "ok",
-      "note": "",
-      "seller_id": "",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "250150594",
       "seller_url": "https://www.wildberries.ru/seller/250150594",
       "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 09:58:40 MSK"
+      "image_url": "https://basket-50.wildberries.cn/vol17212/part1721219/1721219145/images/c516x688/1.webp?picsUpdate=4",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
     },
     {
       "platform": "wildberries",
@@ -138,15 +111,16 @@
       "title": "Аэрогриль Dual Blaze TwinFry CAF-TF101S-AEUR двойной нагрев COSORI",
       "model": "TF101S",
       "shop": "Elmarket",
-      "price": 27451.0,
+      "price": 26144.0,
       "original_price": 74999.0,
       "url": "https://www.wildberries.ru/catalog/530085188/detail.aspx",
       "status": "ok",
-      "note": "",
-      "seller_id": "",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "887363",
       "seller_url": "https://www.wildberries.ru/seller/887363",
       "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 09:58:40 MSK"
+      "image_url": "https://basket-28.wildberries.cn/vol5300/part530085/530085188/images/c516x688/1.webp?picsUpdate=0",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
     },
     {
       "platform": "wildberries",
@@ -158,27 +132,29 @@
       "original_price": 55068.0,
       "url": "https://www.wildberries.ru/catalog/618163979/detail.aspx",
       "status": "ok",
-      "note": "",
-      "seller_id": "",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "887363",
       "seller_url": "https://www.wildberries.ru/seller/887363",
       "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 09:58:40 MSK"
+      "image_url": "https://basket-31.wildberries.cn/vol6181/part618163/618163979/images/c516x688/1.webp?picsUpdate=0",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
     },
     {
       "platform": "wildberries",
       "platform_cn": "Wildberries",
-      "title": "Аэрогриль Turbo Blaze 6,0 л, керамическая чаша COSORI",
-      "model": "Turbo Blaze",
-      "shop": "digbox - Официальный дилер",
-      "price": 15454.0,
-      "original_price": 17764.0,
-      "url": "https://www.wildberries.ru/catalog/1215182477/detail.aspx",
+      "title": "Аэрогриль CAF-DC601, 6 л, 5 скоростей вращения вентилятора COSORI",
+      "model": "DC601",
+      "shop": "Smart Mall",
+      "price": 11931.0,
+      "original_price": 25628.0,
+      "url": "https://www.wildberries.ru/catalog/850309808/detail.aspx",
       "status": "ok",
-      "note": "",
-      "seller_id": "",
-      "seller_url": "https://www.wildberries.ru/seller/49275",
-      "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 09:58:40 MSK"
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "1385227",
+      "seller_url": "https://www.wildberries.ru/seller/1385227",
+      "seller_type": "客户店铺",
+      "image_url": "https://basket-38.wildberries.cn/vol8503/part850309/850309808/images/c516x688/1.webp?picsUpdate=0",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
     },
     {
       "platform": "wildberries",
@@ -190,11 +166,63 @@
       "original_price": 34803.0,
       "url": "https://www.wildberries.ru/catalog/529941698/detail.aspx",
       "status": "ok",
-      "note": "",
-      "seller_id": "",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "49275",
       "seller_url": "https://www.wildberries.ru/seller/49275",
       "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 09:58:40 MSK"
+      "image_url": "https://basket-28.wildberries.cn/vol5299/part529941/529941698/images/c516x688/1.webp?picsUpdate=3",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
+    },
+    {
+      "platform": "wildberries",
+      "platform_cn": "Wildberries",
+      "title": "Аэрогриль CAF-DC601, 6 л, 5 скоростей вращения вентилятора COSORI",
+      "model": "DC601",
+      "shop": "Smart Mall",
+      "price": 12250.0,
+      "original_price": 25058.0,
+      "url": "https://www.wildberries.ru/catalog/466222652/detail.aspx",
+      "status": "ok",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "1385227",
+      "seller_url": "https://www.wildberries.ru/seller/1385227",
+      "seller_type": "客户店铺",
+      "image_url": "https://basket-26.wildberries.cn/vol4662/part466222/466222652/images/c516x688/1.webp?picsUpdate=0",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
+    },
+    {
+      "platform": "wildberries",
+      "platform_cn": "Wildberries",
+      "title": "Аэрогриль Turbo Blaze 6,0 л, керамическая чаша COSORI",
+      "model": "Turbo Blaze",
+      "shop": "digbox - Официальный дилер",
+      "price": 14990.0,
+      "original_price": 17764.0,
+      "url": "https://www.wildberries.ru/catalog/1215182477/detail.aspx",
+      "status": "ok",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "49275",
+      "seller_url": "https://www.wildberries.ru/seller/49275",
+      "seller_type": "其他卖家",
+      "image_url": "https://basket-44.wildberries.cn/vol12151/part1215182/1215182477/images/c516x688/1.webp?picsUpdate=2",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
+    },
+    {
+      "platform": "wildberries",
+      "platform_cn": "Wildberries",
+      "title": "Аэрогриль TurboBlaze CAF-DC601 6 л, керамическое покрытие COSORI",
+      "model": "DC601",
+      "shop": "TechHub",
+      "price": 13989.0,
+      "original_price": 22518.0,
+      "url": "https://www.wildberries.ru/catalog/1721356845/detail.aspx",
+      "status": "ok",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "250150594",
+      "seller_url": "https://www.wildberries.ru/seller/250150594",
+      "seller_type": "客户店铺",
+      "image_url": "https://basket-50.wildberries.cn/vol17213/part1721356/1721356845/images/c516x688/1.webp?picsUpdate=4",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
     },
     {
       "platform": "wildberries",
@@ -206,43 +234,12 @@
       "original_price": 21165.0,
       "url": "https://www.wildberries.ru/catalog/1542991638/detail.aspx",
       "status": "ok",
-      "note": "",
-      "seller_id": "",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "49275",
       "seller_url": "https://www.wildberries.ru/seller/49275",
       "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 09:58:40 MSK"
-    },
-    {
-      "platform": "wildberries",
-      "platform_cn": "Wildberries",
-      "title": "Аэрогриль TurboBlaze CAF-DC601 6 л, керамическое покрытие COSORI",
-      "model": "DC601",
-      "shop": "AWSD",
-      "price": 14280.0,
-      "original_price": 21474.0,
-      "url": "https://www.wildberries.ru/catalog/1810742310/detail.aspx",
-      "status": "ok",
-      "note": "",
-      "seller_id": "",
-      "seller_url": "https://www.wildberries.ru/seller/466700",
-      "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 09:58:40 MSK"
-    },
-    {
-      "platform": "wildberries",
-      "platform_cn": "Wildberries",
-      "title": "Аэрогриль TurboBlaze CAF-DC601 6 л, керамическое покрытие COSORI",
-      "model": "DC601",
-      "shop": "TechHub",
-      "price": 14422.0,
-      "original_price": 22518.0,
-      "url": "https://www.wildberries.ru/catalog/1721356845/detail.aspx",
-      "status": "ok",
-      "note": "",
-      "seller_id": "",
-      "seller_url": "https://www.wildberries.ru/seller/250150594",
-      "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 09:58:40 MSK"
+      "image_url": "https://basket-48.wildberries.cn/vol15429/part1542991/1542991638/images/c516x688/1.webp?picsUpdate=2",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
     },
     {
       "platform": "wildberries",
@@ -250,31 +247,50 @@
       "title": "Аэрогриль электрический CP158-AF 5,5 л, 11 программ COSORI",
       "model": "CP158",
       "shop": "AWSD",
-      "price": 9500.0,
+      "price": 9118.0,
       "original_price": 14286.0,
       "url": "https://www.wildberries.ru/catalog/1810736163/detail.aspx",
       "status": "ok",
-      "note": "",
-      "seller_id": "",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "466700",
       "seller_url": "https://www.wildberries.ru/seller/466700",
       "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 09:58:40 MSK"
+      "image_url": "https://basket-52.wildberries.cn/vol18107/part1810736/1810736163/images/c516x688/1.webp?picsUpdate=3",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
     },
     {
       "platform": "wildberries",
       "platform_cn": "Wildberries",
-      "title": "Аэрогриль CAF-DC601, 6 л, 5 скоростей вращения вентилятора COSORI",
-      "model": "DC601",
+      "title": "Аэрогриль электрический CP158-AF, Белый, 5.5 л COSORI",
+      "model": "CP158",
       "shop": "Smart Mall",
-      "price": 12620.0,
-      "original_price": 25041.0,
-      "url": "https://www.wildberries.ru/catalog/466222652/detail.aspx",
+      "price": 9739.0,
+      "original_price": 24139.0,
+      "url": "https://www.wildberries.ru/catalog/497562916/detail.aspx",
       "status": "ok",
-      "note": "",
-      "seller_id": "",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "1385227",
       "seller_url": "https://www.wildberries.ru/seller/1385227",
       "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 09:58:40 MSK"
+      "image_url": "https://basket-27.wildberries.cn/vol4975/part497562/497562916/images/c516x688/1.webp?picsUpdate=0",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
+    },
+    {
+      "platform": "wildberries",
+      "platform_cn": "Wildberries",
+      "title": "Аэрогриль TurboBlaze CAF-DC601 6 л, керамическое покрытие COSORI",
+      "model": "DC601",
+      "shop": "AWSD",
+      "price": 14048.0,
+      "original_price": 22011.0,
+      "url": "https://www.wildberries.ru/catalog/1810742310/detail.aspx",
+      "status": "ok",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "466700",
+      "seller_url": "https://www.wildberries.ru/seller/466700",
+      "seller_type": "客户店铺",
+      "image_url": "https://basket-52.wildberries.cn/vol18107/part1810742/1810742310/images/c516x688/1.webp?picsUpdate=3",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
     },
     {
       "platform": "wildberries",
@@ -286,11 +302,12 @@
       "original_price": 21379.0,
       "url": "https://www.wildberries.ru/catalog/1191674303/detail.aspx",
       "status": "ok",
-      "note": "",
-      "seller_id": "",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "49275",
       "seller_url": "https://www.wildberries.ru/seller/49275",
       "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 09:58:40 MSK"
+      "image_url": "https://basket-44.wildberries.cn/vol11916/part1191674/1191674303/images/c516x688/1.webp?picsUpdate=2",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
     },
     {
       "platform": "wildberries",
@@ -298,79 +315,16 @@
       "title": "Аэрогриль CAF-L501, 4,7 л, циркуляция тепла на 360° COSORI",
       "model": "L501",
       "shop": "Smart Mall",
-      "price": 7591.0,
-      "original_price": 16362.0,
+      "price": 7369.0,
+      "original_price": 16373.0,
       "url": "https://www.wildberries.ru/catalog/466207684/detail.aspx",
       "status": "ok",
-      "note": "",
-      "seller_id": "",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "1385227",
       "seller_url": "https://www.wildberries.ru/seller/1385227",
       "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 09:58:40 MSK"
-    },
-    {
-      "platform": "wildberries",
-      "platform_cn": "Wildberries",
-      "title": "Аэрогриль Cosori Turbo Blaze, белый, 6 литров, керамическая ",
-      "model": "Turbo Blaze",
-      "shop": "程涵",
-      "price": 32143.0,
-      "original_price": 91316.0,
-      "url": "https://www.wildberries.ru/catalog/1962843965/detail.aspx",
-      "status": "ok",
-      "note": "",
-      "seller_id": "",
-      "seller_url": "https://www.wildberries.ru/seller/250216135",
-      "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 09:58:41 MSK"
-    },
-    {
-      "platform": "wildberries",
-      "platform_cn": "Wildberries",
-      "title": "Аэрогриль Cosori Turbo Blaze, белый, 6 литров, керамическая ",
-      "model": "Turbo Blaze",
-      "shop": "程涵虹唔",
-      "price": 32143.0,
-      "original_price": 91316.0,
-      "url": "https://www.wildberries.ru/catalog/1962864166/detail.aspx",
-      "status": "ok",
-      "note": "",
-      "seller_id": "",
-      "seller_url": "https://www.wildberries.ru/seller/250217278",
-      "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 09:58:41 MSK"
-    },
-    {
-      "platform": "wildberries",
-      "platform_cn": "Wildberries",
-      "title": "COSORI Аэрогриль Dual Blaze Twin Fry CAF-TF102S, 10л ",
-      "model": "TF102S",
-      "shop": "Vespryn",
-      "price": 57004.0,
-      "original_price": 71255.0,
-      "url": "https://www.wildberries.ru/catalog/2278169570/detail.aspx",
-      "status": "ok",
-      "note": "",
-      "seller_id": "",
-      "seller_url": "https://www.wildberries.ru/seller/250189924",
-      "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 09:58:41 MSK"
-    },
-    {
-      "platform": "wildberries",
-      "platform_cn": "Wildberries",
-      "title": "Аэрогриль с двумя чашами CAF-DC112 10,8 л, 2630 Вт COSORI",
-      "model": "DC112",
-      "shop": "AWSD",
-      "price": 28129.0,
-      "original_price": 43210.0,
-      "url": "https://www.wildberries.ru/catalog/1809429724/detail.aspx",
-      "status": "ok",
-      "note": "",
-      "seller_id": "",
-      "seller_url": "https://www.wildberries.ru/seller/466700",
-      "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 09:58:41 MSK"
+      "image_url": "https://basket-26.wildberries.cn/vol4662/part466207/466207684/images/c516x688/1.webp?picsUpdate=0",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
     },
     {
       "platform": "wildberries",
@@ -378,63 +332,135 @@
       "title": "Аэрогриль с двумя чашами три ТЭНа CAF-DC 123S-DEUR COSORI",
       "model": "DC123S",
       "shop": "Elmarket",
-      "price": 34887.0,
+      "price": 33301.0,
       "original_price": 90980.0,
       "url": "https://www.wildberries.ru/catalog/618106453/detail.aspx",
       "status": "ok",
-      "note": "",
-      "seller_id": "",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "887363",
       "seller_url": "https://www.wildberries.ru/seller/887363",
       "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 09:58:41 MSK"
+      "image_url": "https://basket-31.wildberries.cn/vol6181/part618106/618106453/images/c516x688/1.webp?picsUpdate=0",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
     },
     {
       "platform": "wildberries",
       "platform_cn": "Wildberries",
-      "title": "Аэрогриль электрический CP158-AF, Белый, 5.5 л COSORI",
-      "model": "CP158",
-      "shop": "见商品页",
-      "price": 10034.0,
-      "original_price": 24122.0,
-      "url": "https://www.wildberries.ru/catalog/497562916/detail.aspx",
+      "title": "Аэрогриль с двумя чашами CAF-DC112 10,8 л, 2630 Вт COSORI",
+      "model": "DC112",
+      "shop": "AWSD",
+      "price": 27827.0,
+      "original_price": 43210.0,
+      "url": "https://www.wildberries.ru/catalog/1809429724/detail.aspx",
       "status": "ok",
-      "note": "",
-      "seller_id": "",
-      "seller_url": "",
-      "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 09:58:41 MSK"
-    },
-    {
-      "platform": "wildberries",
-      "platform_cn": "Wildberries",
-      "title": "Аэрогриль COSORI CP158 для дома, русская версия, 5,5 л, 11 ",
-      "model": "CP158",
-      "shop": "见商品页",
-      "price": 27582.0,
-      "original_price": 43097.0,
-      "url": "https://www.wildberries.ru/catalog/2331835541/detail.aspx",
-      "status": "ok",
-      "note": "",
-      "seller_id": "",
-      "seller_url": "",
-      "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 09:58:41 MSK"
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "466700",
+      "seller_url": "https://www.wildberries.ru/seller/466700",
+      "seller_type": "客户店铺",
+      "image_url": "https://basket-52.wildberries.cn/vol18094/part1809429/1809429724/images/c516x688/1.webp?picsUpdate=4",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
     },
     {
       "platform": "wildberries",
       "platform_cn": "Wildberries",
       "title": "Аэрогриль Cosori Turbo Blaze, белый, 6 литров, керамическая ",
       "model": "Turbo Blaze",
-      "shop": "见商品页",
-      "price": 32977.0,
-      "original_price": 82443.0,
+      "shop": "程涵",
+      "price": 30703.0,
+      "original_price": 91380.0,
+      "url": "https://www.wildberries.ru/catalog/1962843965/detail.aspx",
+      "status": "ok",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "250216135",
+      "seller_url": "https://www.wildberries.ru/seller/250216135",
+      "seller_type": "其他卖家",
+      "image_url": "https://basket-54.wildberries.cn/vol19628/part1962843/1962843965/images/c516x688/1.webp?picsUpdate=0",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
+    },
+    {
+      "platform": "wildberries",
+      "platform_cn": "Wildberries",
+      "title": "Аэрогриль Cosori Turbo Blaze, белый, 6 литров, керамическая ",
+      "model": "Turbo Blaze",
+      "shop": "程涵虹唔",
+      "price": 30703.0,
+      "original_price": 91380.0,
+      "url": "https://www.wildberries.ru/catalog/1962864166/detail.aspx",
+      "status": "ok",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "250217278",
+      "seller_url": "https://www.wildberries.ru/seller/250217278",
+      "seller_type": "其他卖家",
+      "image_url": "https://basket-54.wildberries.cn/vol19628/part1962864/1962864166/images/c516x688/1.webp?picsUpdate=0",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
+    },
+    {
+      "platform": "wildberries",
+      "platform_cn": "Wildberries",
+      "title": "COSORI Аэрогриль Dual Blaze Twin Fry CAF-TF102S, 10л ",
+      "model": "TF102S",
+      "shop": "Vespryn",
+      "price": 40745.0,
+      "original_price": 50932.0,
+      "url": "https://www.wildberries.ru/catalog/2278169570/detail.aspx",
+      "status": "ok",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "250189924",
+      "seller_url": "https://www.wildberries.ru/seller/250189924",
+      "seller_type": "其他卖家",
+      "image_url": "https://basket-58.wildberries.cn/vol22781/part2278169/2278169570/images/c516x688/1.webp?picsUpdate=0",
+      "fetched_at": "2026-11-30 04:09:05 MSK"
+    },
+    {
+      "platform": "wildberries",
+      "platform_cn": "Wildberries",
+      "title": "Аэрогриль с двумя чашами CAF-DC112 10,8 л, 2630 Вт COSORI",
+      "model": "DC112",
+      "shop": "TechHub",
+      "price": 28173.0,
+      "original_price": 44969.0,
+      "url": "https://www.wildberries.ru/catalog/1721446292/detail.aspx",
+      "status": "ok",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "250150594",
+      "seller_url": "https://www.wildberries.ru/seller/250150594",
+      "seller_type": "客户店铺",
+      "image_url": "https://basket-50.wildberries.cn/vol17214/part1721446/1721446292/images/c516x688/1.webp?picsUpdate=5",
+      "fetched_at": "2026-11-30 04:09:06 MSK"
+    },
+    {
+      "platform": "wildberries",
+      "platform_cn": "Wildberries",
+      "title": "Аэрогриль CAF-R901-AEUR COSORI",
+      "model": "R901",
+      "shop": "Elmarket",
+      "price": 24393.0,
+      "original_price": 62200.0,
+      "url": "https://www.wildberries.ru/catalog/530039212/detail.aspx",
+      "status": "ok",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "887363",
+      "seller_url": "https://www.wildberries.ru/seller/887363",
+      "seller_type": "其他卖家",
+      "image_url": "https://basket-28.wildberries.cn/vol5300/part530039/530039212/images/c516x688/1.webp?picsUpdate=0",
+      "fetched_at": "2026-11-30 04:09:06 MSK"
+    },
+    {
+      "platform": "wildberries",
+      "platform_cn": "Wildberries",
+      "title": "Аэрогриль Cosori Turbo Blaze, белый, 6 литров, керамическая ",
+      "model": "Turbo Blaze",
+      "shop": "Mirovoy Torg JGL7",
+      "price": 33000.0,
+      "original_price": 82501.0,
       "url": "https://www.wildberries.ru/catalog/1933615037/detail.aspx",
       "status": "ok",
-      "note": "",
-      "seller_id": "",
-      "seller_url": "",
+      "note": "到手价为 WB Кошельком 价",
+      "seller_id": "250188077",
+      "seller_url": "https://www.wildberries.ru/seller/250188077",
       "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 09:58:42 MSK"
+      "image_url": "https://basket-53.wildberries.cn/vol19336/part1933615/1933615037/images/c516x688/1.webp?picsUpdate=0",
+      "fetched_at": "2026-11-30 04:09:06 MSK"
     },
     {
       "platform": "yandex",
@@ -450,7 +476,8 @@
       "seller_id": "197276196",
       "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=197276196&searchContext=sins_ctx",
       "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/20929558/pic14d37d2bbdbcd8f70dccf74ca41409a0/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
     },
     {
       "platform": "yandex",
@@ -466,7 +493,8 @@
       "seller_id": "7860288",
       "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=7860288&searchContext=sins_ctx",
       "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/21078496/pic9714c9fc7f31101f2b42c3d64671823d/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
     },
     {
       "platform": "yandex",
@@ -482,23 +510,8 @@
       "seller_id": "7860288",
       "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=7860288&searchContext=sins_ctx",
       "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
-    },
-    {
-      "platform": "yandex",
-      "platform_cn": "Yandex Market",
-      "title": "Аэрогриль электрический COSORI CAF-P585S（То же, что и CAF-P583S）, 6.4 л, Wi-Fi, мультифункциональный аэрогриль",
-      "model": "P585S",
-      "shop": "WISE MALL",
-      "price": 14991.0,
-      "original_price": null,
-      "url": "https://market.yandex.ru/card/aerogril-elektricheskiy-cosori-caf-p585sto-zhe-chto-i-caf-p583s-64-l-wi-fi-multifunktsionalnyy-aerogril/4824546722",
-      "status": "ok",
-      "note": "到手价为搜索页展示价；店铺名来自搜索页商家 ID",
-      "seller_id": "216468793",
-      "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=216468793&searchContext=sins_ctx",
-      "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/19155132/pic5c987aa6859332c8631b0059d0f35e1c/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
     },
     {
       "platform": "yandex",
@@ -514,7 +527,8 @@
       "seller_id": "216468793",
       "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=216468793&searchContext=sins_ctx",
       "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/11918420/pic27f6e6ce70dac7edad633f80f98c6b51/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
     },
     {
       "platform": "yandex",
@@ -530,23 +544,42 @@
       "seller_id": "7860288",
       "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=7860288&searchContext=sins_ctx",
       "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/21622784/picf4a3139aaa084d13c096b768870a5f9c/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
     },
     {
       "platform": "yandex",
       "platform_cn": "Yandex Market",
-      "title": "Аэрогриль COSORI CAF-DC601, 9-в-1 без масла, 6 л, фритюрница без масла, 1725 Вт, сенсорное управление, для дома",
+      "title": "Аэрогриль COSORI CAF-DC601, 9-в-1 без масла, 6 л, фритюрница без масла, 1725 Вт, быстрая готовка",
       "model": "DC601",
       "shop": "WISE MALL",
-      "price": 11215.0,
+      "price": 11223.0,
       "original_price": null,
-      "url": "https://market.yandex.ru/card/aerogril-cosori-caf-dc601-9-v-1-bez-masla-6-l-frityurnitsa-bez-masla-1725-vt-sensornoye-upravleniye-dlya-doma/5082275781",
+      "url": "https://market.yandex.ru/card/aerogril-cosori-caf-dc601-9-v-1-bez-masla-6-l-frityurnitsa-bez-masla-1725-vt-bystraya-gotovka/4824540199",
       "status": "ok",
       "note": "到手价为搜索页展示价；店铺名来自搜索页商家 ID",
       "seller_id": "216468793",
       "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=216468793&searchContext=sins_ctx",
       "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/15250760/pic1c7aaa066f4e10e09ab458dba196408a/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
+    },
+    {
+      "platform": "yandex",
+      "platform_cn": "Yandex Market",
+      "title": "Аэрогриль COSORI CAF-R901 8.5 л, аэрогриль с двумя чашами, 6 в 1 с дисплеем, большой аэрогриль для семьи",
+      "model": "R901",
+      "shop": "WISE MALL",
+      "price": 16226.0,
+      "original_price": null,
+      "url": "https://market.yandex.ru/card/aerogril-elektricheskiy--cosori-caf-r903-85-l-aerogril-s-dvumya-chashami-6-v-1-s-displeyem-bolshoy-aerogril-dlya-semi/4824540198",
+      "status": "ok",
+      "note": "到手价为搜索页展示价；店铺名来自搜索页商家 ID",
+      "seller_id": "216468793",
+      "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=216468793&searchContext=sins_ctx",
+      "seller_type": "客户店铺",
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/11918420/piccac06d84ff5933a6b1bc7de12a364e77/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
     },
     {
       "platform": "yandex",
@@ -554,7 +587,7 @@
       "title": "COSORI Аэрогриль Turbo Tower Pro Smart CAF-DC113S, 10,8 л, аэрогриль с двумя чашами, 7 функций, черный",
       "model": "DC113S",
       "shop": "Супер-центр",
-      "price": 26066.0,
+      "price": 25670.0,
       "original_price": null,
       "url": "https://market.yandex.ru/card/cosori-aerogril-turbo-tower-pro-smart-caf-dc113s-108-l-aerogril-s-dvumya-chashami-7-funktsiy-chernyy/6184008405",
       "status": "ok",
@@ -562,39 +595,8 @@
       "seller_id": "216393516",
       "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=216393516&searchContext=sins_ctx",
       "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
-    },
-    {
-      "platform": "yandex",
-      "platform_cn": "Yandex Market",
-      "title": "Аэрогриль Cosori Turbo Blaze, белый, 6 литров, керамическая чаша",
-      "model": "Turbo Blaze",
-      "shop": "zhangzhihshop",
-      "price": 43189.0,
-      "original_price": null,
-      "url": "https://market.yandex.ru/card/aerogril-cosori-turbo-blaze-belyy-6-litrov-keramicheskaya-chasha/233110818928152577",
-      "status": "ok",
-      "note": "到手价为搜索页展示价；店铺名来自搜索页商家 ID",
-      "seller_id": "217038610",
-      "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=217038610&searchContext=sins_ctx",
-      "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
-    },
-    {
-      "platform": "yandex",
-      "platform_cn": "Yandex Market",
-      "title": "Аэрогриль COSORI CAF-DC601, 9-в-1 без масла, 6 л, фритюрница без масла, 1725 Вт, быстрая готовка",
-      "model": "DC601",
-      "shop": "Супер-центр",
-      "price": 11932.0,
-      "original_price": null,
-      "url": "https://market.yandex.ru/card/aerogril-cosori-caf-dc601-9-v-1-bez-masla-6-l-frityurnitsa-bez-masla-1725-vt-bystraya-gotovka/6183787280",
-      "status": "ok",
-      "note": "到手价为搜索页展示价；店铺名来自搜索页商家 ID",
-      "seller_id": "216393516",
-      "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=216393516&searchContext=sins_ctx",
-      "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/18234312/2a0000019b59f9567b47e3c8617e57659c72/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
     },
     {
       "platform": "yandex",
@@ -610,7 +612,42 @@
       "seller_id": "919297",
       "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=919297&searchContext=sins_ctx",
       "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/16141378/picb767e4158fbc7037b58447367b1ce771/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
+    },
+    {
+      "platform": "yandex",
+      "platform_cn": "Yandex Market",
+      "title": "Аэрогриль COSORI CAF-DC601, 9-в-1 без масла, 6 л, фритюрница без масла, 1725 Вт, быстрая готовка",
+      "model": "DC601",
+      "shop": "Супер-центр",
+      "price": 11952.0,
+      "original_price": null,
+      "url": "https://market.yandex.ru/card/aerogril-cosori-caf-dc601-9-v-1-bez-masla-6-l-frityurnitsa-bez-masla-1725-vt-bystraya-gotovka/6183787280",
+      "status": "ok",
+      "note": "到手价为搜索页展示价；店铺名来自搜索页商家 ID",
+      "seller_id": "216393516",
+      "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=216393516&searchContext=sins_ctx",
+      "seller_type": "客户店铺",
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/20240442/2a0000019fbc7946dc6ddada1e307d21455a/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
+    },
+    {
+      "platform": "yandex",
+      "platform_cn": "Yandex Market",
+      "title": "Аэрогриль Cosori Turbo Blaze, белый, 6 литров, керамическая чаша",
+      "model": "Turbo Blaze",
+      "shop": "zhangzhihshop",
+      "price": 43217.0,
+      "original_price": null,
+      "url": "https://market.yandex.ru/card/aerogril-cosori-turbo-blaze-belyy-6-litrov-keramicheskaya-chasha/233110818928152577",
+      "status": "ok",
+      "note": "到手价为搜索页展示价；店铺名来自搜索页商家 ID",
+      "seller_id": "217038610",
+      "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=217038610&searchContext=sins_ctx",
+      "seller_type": "其他卖家",
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/22017939/pic59963ddf2f9a8a25e4e34c0bc6a5c961/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
     },
     {
       "platform": "yandex",
@@ -626,39 +663,8 @@
       "seller_id": "919297",
       "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=919297&searchContext=sins_ctx",
       "seller_type": "客户店铺",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
-    },
-    {
-      "platform": "yandex",
-      "platform_cn": "Yandex Market",
-      "title": "COSORI Аэрогриль CP158-AF, 5,5л 1700Вт, без масла, для здорового питания, белый",
-      "model": "CP158",
-      "shop": "yanjiang02",
-      "price": 24193.0,
-      "original_price": null,
-      "url": "https://market.yandex.ru/card/cosori-aerogril-cp158-af-55l-1700vt-bez-masla-dlya-zdorovogo-pitaniya-belyy/227278823253803008",
-      "status": "ok",
-      "note": "到手价为搜索页展示价；店铺名来自搜索页商家 ID",
-      "seller_id": "217018555",
-      "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=217018555&searchContext=sins_ctx",
-      "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
-    },
-    {
-      "platform": "yandex",
-      "platform_cn": "Yandex Market",
-      "title": "Аэрогриль COSORI CAF-P585S EU, сенсорное управление, 12 режимов, без масла",
-      "model": "P585S",
-      "shop": "AEMlu",
-      "price": 36824.0,
-      "original_price": null,
-      "url": "https://market.yandex.ru/card/aerogril-cosori-caf-p585s-eu-sensornoye-upravleniye-12-rezhimov-bez-masla/6064165744",
-      "status": "ok",
-      "note": "到手价为搜索页展示价；店铺名来自搜索页商家 ID",
-      "seller_id": "216884826",
-      "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=216884826&searchContext=sins_ctx",
-      "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/21081608/pic181be7e1e5bf66834cb8da7a10684f5d/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
     },
     {
       "platform": "yandex",
@@ -674,23 +680,42 @@
       "seller_id": "857590",
       "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=857590&searchContext=sins_ctx",
       "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/18740888/pic30167b85906e568a584995c2b5f58e17/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
     },
     {
       "platform": "yandex",
       "platform_cn": "Yandex Market",
-      "title": "Аэрогриль COSORI CAF-R901 8.5 л, аэрогриль с двумя чашами, 6 в 1 с дисплеем, большой аэрогриль для семьи",
-      "model": "R901",
-      "shop": "AEMlu",
-      "price": 35335.0,
+      "title": "COSORI Аэрогриль CP158-AF, 5,5л 1700Вт, без масла, для здорового питания, белый",
+      "model": "CP158",
+      "shop": "yanjiang02",
+      "price": 24209.0,
       "original_price": null,
-      "url": "https://market.yandex.ru/card/aerogril-cosori-caf-r901-85-l-aerogril-s-dvumya-chashami-6-v-1-s-displeyem-bolshoy-aerogril-dlya-semi/6064165739",
+      "url": "https://market.yandex.ru/card/cosori-aerogril-cp158-af-55l-1700vt-bez-masla-dlya-zdorovogo-pitaniya-belyy/227278823253803008",
       "status": "ok",
       "note": "到手价为搜索页展示价；店铺名来自搜索页商家 ID",
-      "seller_id": "216884826",
-      "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=216884826&searchContext=sins_ctx",
+      "seller_id": "217018555",
+      "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=217018555&searchContext=sins_ctx",
       "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/5347250/2a0000019a95ba65628c641cbb959cc2930e/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
+    },
+    {
+      "platform": "yandex",
+      "platform_cn": "Yandex Market",
+      "title": "COSORI Аэрогриль CAF-L501, 4,7 л, 7 в 1, без масла, до -85% жира, для 1-4 человек, черный",
+      "model": "L501",
+      "shop": "xiongbatianxia",
+      "price": 25195.0,
+      "original_price": null,
+      "url": "https://market.yandex.ru/card/cosori-aerogril-caf-l501-47-l-7-v-1-bez-masla-do--85-zhira-dlya-1-4-chelovek-chernyy/239320492530880512",
+      "status": "ok",
+      "note": "到手价为搜索页展示价；店铺名来自搜索页商家 ID",
+      "seller_id": "217038491",
+      "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=217038491&searchContext=sins_ctx",
+      "seller_type": "其他卖家",
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/16472947/2a0000019d964ee6fa62722e684366e9fee9/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
     },
     {
       "platform": "yandex",
@@ -706,7 +731,25 @@
       "seller_id": "857590",
       "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=857590&searchContext=sins_ctx",
       "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/22274883/picba9c505482c3fcaca1ec6d92df1dd004/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
+    },
+    {
+      "platform": "yandex",
+      "platform_cn": "Yandex Market",
+      "title": "Аэрогриль COSORI CAF-P585S EU, сенсорное управление, 12 режимов, без масла",
+      "model": "P585S",
+      "shop": "AEMlu",
+      "price": 36850.0,
+      "original_price": null,
+      "url": "https://market.yandex.ru/card/aerogril-cosori-caf-p585s-eu-sensornoye-upravleniye-12-rezhimov-bez-masla/6064165744",
+      "status": "ok",
+      "note": "到手价为搜索页展示价；店铺名来自搜索页商家 ID",
+      "seller_id": "216884826",
+      "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=216884826&searchContext=sins_ctx",
+      "seller_type": "其他卖家",
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/5243609/2a0000019c0e5461e7aa5153942bb50320a3/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
     },
     {
       "platform": "yandex",
@@ -714,7 +757,7 @@
       "title": "Аэрогриль Cosori Dual Blaze 2 тэна, 6,4л керамическая чаша",
       "model": "Dual Blaze",
       "shop": "wuhongzeshop",
-      "price": 54112.0,
+      "price": 54150.0,
       "original_price": null,
       "url": "https://market.yandex.ru/card/aerogril-cosori-dual-blaze-2-tena-64l-keramicheskaya-chasha/233195806885445632",
       "status": "ok",
@@ -722,23 +765,8 @@
       "seller_id": "217040569",
       "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=217040569&searchContext=sins_ctx",
       "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
-    },
-    {
-      "platform": "yandex",
-      "platform_cn": "Yandex Market",
-      "title": "COSORI Аэрогриль CAF-DC601, 6л,1700Вт, сенсорный экран фритюрница, без масла, air fryer, белый",
-      "model": "DC601",
-      "shop": "ropv",
-      "price": 20275.0,
-      "original_price": null,
-      "url": "https://market.yandex.ru/card/cosori-aerogril-caf-dc601-6l1700vt-sensornyy-ekran-frityurnitsa-bez-masla-air-fryer-belyy/250936532188741634",
-      "status": "ok",
-      "note": "到手价为搜索页展示价；店铺名来自搜索页商家 ID",
-      "seller_id": "217100867",
-      "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=217100867&searchContext=sins_ctx",
-      "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/20906377/pic054ad1c19ee0040ed7df3586e95b20f0/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
     },
     {
       "platform": "yandex",
@@ -746,7 +774,7 @@
       "title": "Аэрогриль Cosori Turbo Blaze, серый, 6 литров, керамическая чаша",
       "model": "Turbo Blaze",
       "shop": "Ангелы Victoria's Secret",
-      "price": 46747.0,
+      "price": 46778.0,
       "original_price": null,
       "url": "https://market.yandex.ru/card/aerogril-cosori-turbo-blaze-seryy-6-litrov-keramicheskaya-chasha/6251270872",
       "status": "ok",
@@ -754,23 +782,25 @@
       "seller_id": "216936449",
       "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=216936449&searchContext=sins_ctx",
       "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/21660542/picc307ff9a2e630b745a28a256c5b35d84/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
     },
     {
       "platform": "yandex",
       "platform_cn": "Yandex Market",
-      "title": "COSORI Аэрогриль CAF-L501, 4,7 л, 7 в 1, без масла, до -85% жира, для 1-4 человек, черный",
-      "model": "L501",
-      "shop": "xiongbatianxia",
-      "price": 25178.0,
+      "title": "COSORI Аэрогриль CAF-DC601, 6л,1700Вт, сенсорный экран фритюрница, без масла, air fryer, белый",
+      "model": "DC601",
+      "shop": "ropv",
+      "price": 20048.0,
       "original_price": null,
-      "url": "https://market.yandex.ru/card/cosori-aerogril-caf-l501-47-l-7-v-1-bez-masla-do--85-zhira-dlya-1-4-chelovek-chernyy/239320492530880512",
+      "url": "https://market.yandex.ru/card/cosori-aerogril-caf-dc601-6l1700vt-sensornyy-ekran-frityurnitsa-bez-masla-air-fryer-belyy/250936532188741634",
       "status": "ok",
       "note": "到手价为搜索页展示价；店铺名来自搜索页商家 ID",
-      "seller_id": "217038491",
-      "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=217038491&searchContext=sins_ctx",
+      "seller_id": "217100867",
+      "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=217100867&searchContext=sins_ctx",
       "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/20908133/picd034537551757d2573858f128ec589a6/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
     },
     {
       "platform": "yandex",
@@ -778,7 +808,7 @@
       "title": "Аэрогриль COSORI LITE SMART 3.8 LT, серый, управление с сенсорной панели",
       "model": "未识别型号",
       "shop": "At your service",
-      "price": 11414.0,
+      "price": 11425.0,
       "original_price": null,
       "url": "https://market.yandex.ru/card/cosori-aerogril-lite-smart-38-lt-seryy/4863733027",
       "status": "ok",
@@ -786,39 +816,25 @@
       "seller_id": "215303119",
       "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=215303119&searchContext=sins_ctx",
       "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/17490986/2a0000019a93dd51d538d98d05d290dc9833/orig",
+      "fetched_at": "2026-11-30 04:09:16 MSK"
     },
     {
       "platform": "yandex",
       "platform_cn": "Yandex Market",
-      "title": "Аэрогриль Cosori Turbo Blaze Air, серый, 6 литров, керамика, DC - мотор",
-      "model": "Turbo Blaze",
-      "shop": "DailyBox",
-      "price": 34370.0,
+      "title": "Аэрогриль COSORI CP158 для дома, русская версия, 5,5 л, 11 программ, керамическое покрытие без PFAS",
+      "model": "CP158",
+      "shop": "Интернет-магазин Лин Сюэ",
+      "price": 35591.0,
       "original_price": null,
-      "url": "https://market.yandex.ru/card/aerogril-cosori-turbo-blaze-air-seryy-6-litrov-keramika-dc---motor/6153332751",
+      "url": "https://market.yandex.ru/card/aerogril-cosori-cp158-dlya-doma-russkaya-versiya-55-l-11-programm-keramicheskoye-pokrytiye-bez-pfas/251643637707173888",
       "status": "ok",
       "note": "到手价为搜索页展示价；店铺名来自搜索页商家 ID",
-      "seller_id": "216929780",
-      "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=216929780&searchContext=sins_ctx",
+      "seller_id": "217030859",
+      "seller_url": "https://market.yandex.ru/search?text=COSORI&businessId=217030859&searchContext=sins_ctx",
       "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 10:00:26 MSK"
-    },
-    {
-      "platform": "ozon",
-      "platform_cn": "Ozon",
-      "title": "—",
-      "model": "—",
-      "shop": "—",
-      "price": null,
-      "original_price": null,
-      "url": "",
-      "status": "blocked",
-      "note": "当前网络 IP 被 Ozon 拦截（403/重定向循环）。配置俄罗斯住宅代理后重试",
-      "seller_id": "",
-      "seller_url": "",
-      "seller_type": "其他卖家",
-      "fetched_at": "2026-11-27 10:00:53 MSK"
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/22386561/pic93f8c3290ea717a0e6aec74a195da7e6/orig",
+      "fetched_at": "2026-11-30 04:09:21 MSK"
     },
     {
       "platform": "ozon",
@@ -826,7 +842,7 @@
       "title": "Аэрогриль COSORI TurboBlaze DC601, русская версия, 6 л, 9 программ, DC-мотор, керамическое покрытие без PFAS",
       "model": "DC601",
       "shop": "本店自售",
-      "price": 13789.0,
+      "price": 15513.0,
       "original_price": 89990.0,
       "url": "https://www.ozon.ru/product/6199035984/",
       "status": "ok",
@@ -834,7 +850,8 @@
       "seller_id": "",
       "seller_url": "https://www.ozon.ru/seller/cosori-official/",
       "seller_type": "我司本土店",
-      "fetched_at": "2026-11-27 10:02:17 MSK"
+      "image_url": "",
+      "fetched_at": "2026-11-30 04:10:53 MSK"
     },
     {
       "platform": "ozon",
@@ -842,7 +859,7 @@
       "title": "Аэрогриль COSORI DC112, русская версия, 2 чаши, 2 ТЭНа, керамическое покрытие без PFAS",
       "model": "DC112",
       "shop": "本店自售",
-      "price": 25260.0,
+      "price": 28240.0,
       "original_price": 177900.0,
       "url": "https://www.ozon.ru/product/6199308646/",
       "status": "ok",
@@ -850,7 +867,8 @@
       "seller_id": "",
       "seller_url": "https://www.ozon.ru/seller/cosori-official/",
       "seller_type": "我司本土店",
-      "fetched_at": "2026-11-27 10:02:17 MSK"
+      "image_url": "",
+      "fetched_at": "2026-11-30 04:10:53 MSK"
     },
     {
       "platform": "ozon",
@@ -858,7 +876,7 @@
       "title": "Аэрогриль COSORI CP158 для дома, русская версия, 5,5 л, 11 программ, керамическое покрытие без PFAS",
       "model": "CP158",
       "shop": "本店自售",
-      "price": 9513.0,
+      "price": 10476.0,
       "original_price": 69990.0,
       "url": "https://www.ozon.ru/product/6199441728/",
       "status": "ok",
@@ -866,161 +884,8 @@
       "seller_id": "",
       "seller_url": "https://www.ozon.ru/seller/cosori-official/",
       "seller_type": "我司本土店",
-      "fetched_at": "2026-11-27 10:02:17 MSK"
+      "image_url": "",
+      "fetched_at": "2026-11-30 04:10:53 MSK"
     }
-  ],
-  "ozon_seller": {
-    "generated_at": "2026-11-27 10:02:17 MSK",
-    "competitor_count": 31,
-    "strategy_count": 2,
-    "competitors": [
-      {
-        "id": 3664464,
-        "name": "market.yandex.ru"
-      },
-      {
-        "id": 16942991,
-        "name": "wildberries.ru (после скидки постоянного покупателя)"
-      },
-      {
-        "id": 16646491,
-        "name": "ozon.ru"
-      },
-      {
-        "id": 12969542,
-        "name": "lavka.yandex.ru"
-      },
-      {
-        "id": 13656165,
-        "name": "5ka.ru"
-      },
-      {
-        "id": 13656167,
-        "name": "samokat.ru"
-      },
-      {
-        "id": 16942293,
-        "name": "citilink.ru"
-      },
-      {
-        "id": 16942296,
-        "name": "dns-shop.ru"
-      },
-      {
-        "id": 16942328,
-        "name": "goldapple.ru"
-      },
-      {
-        "id": 16942297,
-        "name": "mvideo.ru"
-      },
-      {
-        "id": 16942294,
-        "name": "vseinstrumenti.ru"
-      },
-      {
-        "id": 16942300,
-        "name": "sbermarket.ru"
-      },
-      {
-        "id": 19,
-        "name": "holodilnik.ru"
-      },
-      {
-        "id": 24,
-        "name": "eldorado.ru"
-      },
-      {
-        "id": 13656211,
-        "name": "lenta.com"
-      },
-      {
-        "id": 13656212,
-        "name": "online.metro-cc.ru"
-      },
-      {
-        "id": 13656215,
-        "name": "vkusvill.ru"
-      },
-      {
-        "id": 37,
-        "name": "mts.ru"
-      },
-      {
-        "id": 58,
-        "name": "amag.ru"
-      },
-      {
-        "id": 73,
-        "name": "leroymerlin.ru"
-      },
-      {
-        "id": 74,
-        "name": "labirint.ru"
-      },
-      {
-        "id": 76,
-        "name": "lamoda.ru"
-      },
-      {
-        "id": 78,
-        "name": "apteka.ru"
-      },
-      {
-        "id": 89,
-        "name": "4lapy.ru"
-      },
-      {
-        "id": 91,
-        "name": "av.ru"
-      },
-      {
-        "id": 111,
-        "name": "petshop.ru"
-      },
-      {
-        "id": 119,
-        "name": "eapteka.ru"
-      },
-      {
-        "id": 205,
-        "name": "vprok.ru"
-      },
-      {
-        "id": 127,
-        "name": "detmir.ru"
-      },
-      {
-        "id": 131,
-        "name": "petrovich.ru"
-      },
-      {
-        "id": 158,
-        "name": "perekrestok.ru"
-      }
-    ],
-    "strategies": [
-      {
-        "id": "3abf9219-eb93-4cd1-b483-05c2290e3614",
-        "name": "Следовать за самой выгодной ценой",
-        "type": "MIN_EXT_PRICE",
-        "enabled": true,
-        "competitors": [],
-        "product_ids": []
-      },
-      {
-        "id": "15a59f43-0fde-4eb7-b046-be26670f6739",
-        "name": "Самый дешёвый на Ozon",
-        "type": "COMP_PRICE",
-        "enabled": true,
-        "competitors": [
-          {
-            "coefficient": 1,
-            "competitor_id": 16646491
-          }
-        ],
-        "product_ids": []
-      }
-    ]
-  }
+  ]
 }
