@@ -240,29 +240,34 @@ python push_feishu.py --mode both
 飞书多维表格的**应用身份（tenant_access_token）无法被添加为表格协作者**，自建应用调用写记录接口会一直返回 `91403`。  
 解决办法是走 OAuth 用你自己的账号授权，脚本以**用户身份（user_access_token）**写表——你本来就是表格所有者，权限天然满足。
 
-当前配置（已生效，无需重复操作）：
+当前配置：
 
-- 开放平台 → 安全设置 → 重定向 URL：`https://example.com/callback`
-- 权限：`bitable:app`（应用身份 + 用户身份均已开通，版本已发布）
+- 开放平台 → 安全设置 → 重定向 URL：`http://localhost:8765/callback`
+- 权限：`bitable:app`（应用身份 + 用户身份均已开通，版本已发布），授权链接另带 `offline_access` 换取 refresh_token
 - 凭证文件：`feishu_user_token.json`（含 access_token 与 refresh_token）
 
-### 重新授权步骤（凭证过期时才需要做）
+**为什么授权后会跳到 `iana.org/help/example-domains`？**  
+之前重定向 URL 填的是 `https://example.com/callback`，但 `example.com` 是 IANA 保留的示例域名，不接收回调，会自动跳到那张说明页，授权码 `code` 也随之丢失。这是配置问题，不是授权失败。改成下面的本地回调即可解决。
 
-1. 在浏览器打开（把 `app_id` 换成实际 App ID）：
+### 重新授权步骤（凭证过期时才需要做，全自动）
 
-   ```
-   https://open.feishu.cn/open-apis/authen/v1/authorize?app_id=cli_ab8d45f459391c18&redirect_uri=https%3A%2F%2Fexample.com%2Fcallback&scope=bitable%3Aapp&state=cosori
-   ```
-
-2. 用自己的飞书账号点「授权」，浏览器会跳到 `https://example.com/callback?code=xxxx&state=cosori`，复制 `code` 的值。
-3. 执行：
+1. 飞书开放平台 → 你的应用 → **安全设置** → **重定向 URL**：把 `https://example.com/callback` 改成 `http://localhost:8765/callback`（或新增这一条），保存。
+2. 在本目录执行（会自动打开浏览器授权页，并启动本地接收服务）：
 
    ```bash
-   python feishu_oauth.py <刚才复制的code>
+   python feishu_oauth_listen.py
+   ```
+
+3. 用自己的飞书账号点「授权」→ 浏览器跳回本地页面显示「✅ 授权成功」→ 脚本自动兑换凭证、验证多维表格。
+4. 验证命令（可选）：
+
+   ```bash
    python feishu_oauth.py --check
    ```
 
-   第二步输出 `读取表格状态码: 200 0 success` 即成功。
+   输出 `读取表格状态码: 200 0 success` 即成功。
+
+手动备用方案（如果不想改重定向 URL）：把重定向 URL 设为 `https://127.0.0.1`，在浏览器打开授权链接并点授权，浏览器跳到 `127.0.0.1` 后从**地址栏**复制 `?code=xxxx` 里的 code，再执行 `python feishu_oauth.py <code>`。不要再使用 `example.com`，因为它会跳转导致 code 丢失。
 
 ### 凭证维护
 
