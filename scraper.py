@@ -107,6 +107,27 @@ def main() -> int:
             except Exception as exc:
                 print(f"[补位] 读取历史数据失败（忽略）：{exc}", flush=True)
 
+    # 俄罗斯朋友本机采集的结果（如有）优先覆盖本地被拦的 Ozon 前台数据
+    russia_path = DATA_DIR / "russia_products.json"
+    if russia_path.exists():
+        try:
+            remote = json.loads(russia_path.read_text(encoding="utf-8")).get("products", [])
+            local_ozon_seller = [p for p in all_products
+                                 if p.platform == "ozon" and p.note.startswith("来源：Ozon Seller")]
+            all_products = [p for p in all_products if p.platform != "ozon"] + local_ozon_seller
+            added = 0
+            for r in remote:
+                if r.get("status") != "ok" or not r.get("price"):
+                    continue
+                item = Product(**r)
+                item.note = (item.note + "；" if item.note else "") + "来源：俄罗斯本机采集"
+                all_products.append(item)
+                added += 1
+            if added:
+                print(f"[俄罗斯本机] 合并 Ozon 商品 {added} 条", flush=True)
+        except Exception as exc:
+            print(f"[俄罗斯本机] 读取合并失败（忽略）：{exc}", flush=True)
+
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     payload = {
         "query": "COSORI 空气炸锅",
