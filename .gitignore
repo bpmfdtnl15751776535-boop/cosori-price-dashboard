@@ -13,3 +13,8 @@ result.json
 .workbuddy/
 setup_github.py
 github_setup.token
+node_modules/
+.ocr_test/
+.ocr_cache/
+ocr/input.json
+data/version_cache.json
