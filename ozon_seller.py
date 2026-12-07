@@ -5,6 +5,7 @@
   - /v1/pricing-strategy/list              定价策略列表
   - /v1/pricing-strategy/info              策略详情（竞品 + 系数）
   - /v1/pricing-strategy/product/info      某个自己商品的竞品价与竞品商品链接
+  - /v5/product/info/prices                后台「商品价格」页同款最低价（Ozon/站外）
   - /v1/report/products/create + info      商品报告，含"另一市场最低价"及链接
 
 重要边界：这是"定价策略里已配置的竞品池"，不是全站搜索。
@@ -204,6 +205,37 @@ class OzonSeller:
                 })
         return out
 
+    # ---------- 商品价格指数：Ozon/站外同款最低价（后台价格页同款数据） ----------
+    def price_indexes(self, offer_ids: list[str]) -> list[dict[str, Any]]:
+        ids = [str(x) for x in dict.fromkeys(offer_ids) if x]
+        if not ids:
+            return []
+        resp = self.post("/v5/product/info/prices", {
+            "filter": {"offer_id": ids, "visibility": "ALL"},
+            "limit": 100,
+        })
+        rows = (resp or {}).get("items") or []
+        out: list[dict[str, Any]] = []
+        for row in rows:
+            idx = row.get("price_indexes") or {}
+            ozon = idx.get("ozon_index_data") or {}
+            ext = idx.get("external_index_data") or {}
+            price = row.get("price") or {}
+            out.append({
+                "product_id": row.get("product_id"),
+                "offer_id": row.get("offer_id"),
+                "own_price": price.get("price"),
+                "old_price": price.get("old_price"),
+                "ozon_min_price": ozon.get("min_price") or None,
+                "ozon_index_value": ozon.get("price_index_value"),
+                "ozon_index_color": ozon.get("price_index_color"),
+                "external_min_price": ext.get("min_price") or None,
+                "external_index_value": ext.get("price_index_value"),
+                "external_index_color": ext.get("price_index_color"),
+                "color_index": idx.get("color_index"),
+            })
+        return out
+
     # ---------- 商品报告：另一市场最低价 ----------
     def product_report(self, keyword: str = "cosori") -> list[dict[str, Any]]:
         resp = self.post("/v1/report/products/create", {
@@ -320,9 +352,11 @@ def merge_into_dashboard(comp_data: dict[str, Any]) -> None:
     payload = json.loads(path.read_text(encoding="utf-8"))
     rows = payload.get("products", [])
     # 移除上一轮写入的 Seller 数据，避免重复叠加
-    rows = [r for r in rows
-            if not (r.get("platform") == "ozon"
-                    and r.get("note", "").startswith("来源：Ozon Seller"))]
+    old_seller_rows = [r for r in rows
+                       if r.get("platform") == "ozon"
+                       and r.get("note", "").startswith("来源：Ozon Seller")]
+    old_seller_meta = payload.get("ozon_seller")
+    rows = [r for r in rows if r not in old_seller_rows]
     added = 0
     for item in comp_data.get("report_recommendations", []):
         price = item.get("price")
@@ -359,18 +393,29 @@ def merge_into_dashboard(comp_data: dict[str, Any]) -> None:
             fetched_at=pnow(),
         ).to_dict())
         added += 1
+    # 说明：/v5/product/info/prices 的 price_indexes 只给“同款最低价”，
+    # 不是竞品卖家的实际售价列表，因此只保留在 data/ozon_seller.json 供参考，
+    # 不写入看板商品表，避免把最低价误当成市场价格。
+    # API 报错（如密钥过期）且没有新数据时，保留上一轮 Seller 历史记录，
+    # 避免空结果把补位数据挤掉导致商品数凭空减少。
+    if comp_data.get("errors") and added == 0 and old_seller_rows:
+        rows.extend(old_seller_rows)
+        print(f"[保留] Seller API 报错且无新数据，保留 {len(old_seller_rows)} 条历史记录")
     payload["products"] = rows
     payload["count"] = len(rows)
-    payload["ozon_seller"] = {
-        "generated_at": comp_data.get("generated_at"),
-        "competitor_count": len(comp_data.get("competitors", [])),
-        "strategy_count": len(comp_data.get("strategies", [])),
-        "competitors": comp_data.get("competitors", []),
-        "strategies": comp_data.get("strategies", []),
-    }
+    if comp_data.get("errors") and added == 0 and old_seller_meta:
+        payload["ozon_seller"] = old_seller_meta
+    else:
+        payload["ozon_seller"] = {
+            "generated_at": comp_data.get("generated_at"),
+            "competitor_count": len(comp_data.get("competitors", [])),
+            "strategy_count": len(comp_data.get("strategies", [])),
+            "competitors": comp_data.get("competitors", []),
+            "strategies": comp_data.get("strategies", []),
+        }
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     render_html([Product(**r) for r in rows], payload["generated_at"])
-    print(f"[合并] 新增 {added} 条 Ozon 竞品价记录")
+    print(f"[合并] 新增 {added} 条 Ozon Seller 记录（本店价 + 竞品最低价）")
 
 
 def main() -> int:
@@ -388,26 +433,33 @@ def main() -> int:
         return 2
 
     api = OzonSeller(client_id, api_key)
-    print("[1/5] 读取自有 COSORI 商品 ...", flush=True)
+    print("[1/6] 读取自有 COSORI 商品 ...", flush=True)
     own = api.own_products(args.keyword)
     print(f"  -> {len(own)} 件", flush=True)
 
-    print("[2/5] 读取竞品卖家名单 ...", flush=True)
+    print("[2/6] 读取商品价格指数（Ozon / 站外同款最低价）...", flush=True)
+    indexes = api.price_indexes([p.get("offer_id") for p in own if p.get("offer_id")])
+    name_by_offer = {p.get("offer_id"): p.get("name") for p in own}
+    for ix in indexes:
+        ix["name"] = name_by_offer.get(ix.get("offer_id")) or "COSORI 商品"
+    print(f"  -> {len(indexes)} 条", flush=True)
+
+    print("[3/6] 读取竞品卖家名单 ...", flush=True)
     comps = api.competitors()
     print(f"  -> {len(comps)} 家", flush=True)
 
-    print("[3/5] 读取定价策略 ...", flush=True)
+    print("[4/6] 读取定价策略 ...", flush=True)
     strategies = api.strategies()
     print(f"  -> {len(strategies)} 个策略", flush=True)
 
     pids: list[int | str] = [p["product_id"] for p in own if p.get("product_id")]
     for s in strategies:
         pids.extend(s.get("product_ids") or [])
-    print("[4/5] 读取竞品价格与竞品链接 ...", flush=True)
+    print("[5/6] 读取竞品价格与竞品链接 ...", flush=True)
     prices = api.competitor_prices(pids)
     print(f"  -> {len(prices)} 条", flush=True)
 
-    print("[5/5] 读取商品报告中的跨平台推荐价 ...", flush=True)
+    print("[6/6] 读取商品报告中的跨平台推荐价 ...", flush=True)
     report = api.product_report(args.keyword)
     print(f"  -> {len(report)} 条", flush=True)
 
@@ -424,6 +476,7 @@ def main() -> int:
         "competitors": comps,
         "strategies": strategies,
         "competitor_prices": prices,
+        "price_indexes": indexes,
         "report_recommendations": report,
         "errors": api.errors,
     }
