@@ -94,35 +94,12 @@ jobs:
           publish_branch: gh-pages
           keep_files: false
 
-      # 仅定时运行推送；手动触发（workflow_dispatch / repository_dispatch）只更新看板，
-      # 不再重复发卡片，保证每天最多一条飞书通知。
-      # 本地自动化已暂停，不再有 refresh_token 争用；若配置了用户凭证密钥，
-      # 云端可同时写入多维表格，否则仍只推群卡片。
-      - name: 准备飞书用户凭证（可选）
-        if: steps.count.outputs.valid != '0' && github.event_name == 'schedule'
-        env:
-          FEISHU_USER_TOKEN_JSON: ${{ secrets.FEISHU_USER_TOKEN_JSON }}
-        run: |
-          if [ -n "$FEISHU_USER_TOKEN_JSON" ]; then
-            printf '%s' "$FEISHU_USER_TOKEN_JSON" > feishu_user_token.json
-            echo "已载入飞书用户凭证"
-          else
-            echo "未配置 FEISHU_USER_TOKEN_JSON，本次仅推群卡片"
-          fi
-
-      - name: 推送飞书（群卡片 + 可选多维表格）
+      # 仅定时运行推送群卡片；手动触发只更新看板，保证每天最多一条通知。
+      # 多维表格只由本地兜底自动化写入（工作日 9:30），避免云端与本地争用
+      # 一次性 refresh_token（云端写表格会报 20026 凭证已使用）。
+      - name: 推送飞书群卡片
         if: steps.count.outputs.valid != '0' && github.event_name == 'schedule'
         env:
           FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
-          FEISHU_WEBHOOK_SECRET: ${{ secrets.FEISHU_WEBHOOK_SECRET }}
-          FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
-          FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
-          FEISHU_APP_TOKEN: ${{ secrets.FEISHU_APP_TOKEN }}
-          FEISHU_TABLE_ID: ${{ secrets.FEISHU_TABLE_ID }}
           DASHBOARD_URL: ${{ secrets.DASHBOARD_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
-        run: |
-          if [ -s feishu_user_token.json ] && [ -n "$FEISHU_APP_ID" ] && [ -n "$FEISHU_APP_SECRET" ] && [ -n "$FEISHU_APP_TOKEN" ] && [ -n "$FEISHU_TABLE_ID" ]; then
-            python push_feishu.py --mode both
-          else
-            python push_feishu.py --mode card
-          fi
+        run: python push_feishu.py --mode card
