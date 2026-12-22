@@ -94,11 +94,11 @@ jobs:
           publish_branch: gh-pages
           keep_files: false
 
-      # 仅定时运行推送群卡片；手动触发只更新看板，保证每天最多一条通知。
-      # 多维表格只由本地兜底自动化写入（工作日 9:30），避免云端与本地争用
-      # 一次性 refresh_token（云端写表格会报 20026 凭证已使用）。
-      - name: 推送飞书群卡片
-        if: steps.count.outputs.valid != '0' && github.event_name == 'schedule'
+      # 飞书群卡片推送已全部交给本地 WorkBuddy 自动化（每天 10:00 / 16:00 各一次）。
+      # 云端不再推送，避免与本地重复、每天超过两条通知。
+      # 此步骤保留但强制不执行，方便日后需要时改回 if 条件即可恢复。
+      - name: 推送飞书群卡片（已停用）
+        if: false
         env:
           FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
           DASHBOARD_URL: ${{ secrets.DASHBOARD_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
