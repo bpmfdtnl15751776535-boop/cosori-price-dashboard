@@ -23,7 +23,6 @@ permissions:
 env:
   COSORI_BROWSER: chromium
   NO_PROXY: '*'
-  no_proxy: '*'
 
 jobs:
   update:
