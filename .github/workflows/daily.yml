@@ -77,7 +77,10 @@ jobs:
           cp data/products.json data/last_good.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f data/last_good.json data/price_watch_state.json data/.feishu_card_sent.json
+          git add -f data/last_good.json
+          for f in data/price_watch_state.json data/.feishu_card_sent.json; do
+            if [ -f "$f" ]; then git add -f "$f"; fi
+          done
           if git diff --cached --quiet; then
             echo "状态文件无变化"
           else
