@@ -1,0 +1,944 @@
+{
+  "date": "2026-12-26",
+  "at": "2026-12-26T07:46:34",
+  "pushed": true,
+  "changed": false,
+  "count": 85,
+  "prices": [
+    [
+      [
+        "Ozon",
+        "CP158",
+        "https://www.ozon.ru/product/3167515577/"
+      ],
+      {
+        "price": 9735.0,
+        "shop": "COSORI-Official-Online"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "CP158",
+        "https://www.ozon.ru/product/3457226985/"
+      ],
+      {
+        "price": 9735.0,
+        "shop": "COSORI-Official-Online"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "CP158",
+        "https://www.ozon.ru/product/5251309856/"
+      ],
+      {
+        "price": 8742.0,
+        "shop": "Nan Jing6"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "CP158",
+        "https://www.ozon.ru/product/5677026674/"
+      ],
+      {
+        "price": 9476.0,
+        "shop": "COSORI Official"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "CP158",
+        "https://www.ozon.ru/product/5889780075/"
+      ],
+      {
+        "price": 8964.0,
+        "shop": "Логистик-Сервис"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "CP158",
+        "https://www.ozon.ru/product/5961903096/"
+      ],
+      {
+        "price": 8963.0,
+        "shop": "Абсолют Трейд"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "CP158",
+        "https://www.ozon.ru/product/6694171385/"
+      ],
+      {
+        "price": 13808.0,
+        "shop": "БЭТЕЛЬ"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "CP158",
+        "https://www.ozon.ru/product/6703940242/"
+      ],
+      {
+        "price": 12030.0,
+        "shop": "onlybt"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "CP158",
+        "https://www.ozon.ru/product/6747202017/"
+      ],
+      {
+        "price": 22425.0,
+        "shop": "drpgc74"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "CS158",
+        "https://www.ozon.ru/product/1623881537/"
+      ],
+      {
+        "price": 17401.0,
+        "shop": "HSS Global Hub"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "CS158",
+        "https://www.ozon.ru/product/2059794026/"
+      ],
+      {
+        "price": 16300.0,
+        "shop": "MallTurk"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "CS158",
+        "https://www.ozon.ru/product/5000280485/"
+      ],
+      {
+        "price": 15397.0,
+        "shop": "Официальный представитель EuroShopping"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC112",
+        "https://www.ozon.ru/product/2842834412/"
+      ],
+      {
+        "price": 27891.0,
+        "shop": "DIGBOX.RU"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC112",
+        "https://www.ozon.ru/product/3168670914/"
+      ],
+      {
+        "price": 27228.0,
+        "shop": "COSORI-Official-Online"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC112",
+        "https://www.ozon.ru/product/5676261092/"
+      ],
+      {
+        "price": 30010.0,
+        "shop": "COSORI Official"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC112",
+        "https://www.ozon.ru/product/5889812287/"
+      ],
+      {
+        "price": 27378.0,
+        "shop": "Логистик-Сервис"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC112",
+        "https://www.ozon.ru/product/5961903091/"
+      ],
+      {
+        "price": 27378.0,
+        "shop": "Абсолют Трейд"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC112",
+        "https://www.ozon.ru/product/6098095826/"
+      ],
+      {
+        "price": 20368.0,
+        "shop": "Shop 5840287"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC112",
+        "https://www.ozon.ru/product/6693786423/"
+      ],
+      {
+        "price": 38781.0,
+        "shop": "БЭТЕЛЬ"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC601",
+        "https://www.ozon.ru/product/2514906703/"
+      ],
+      {
+        "price": 17706.0,
+        "shop": "Humaliva Germany"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC601",
+        "https://www.ozon.ru/product/3167903421/"
+      ],
+      {
+        "price": 13506.0,
+        "shop": "COSORI-Official-Online"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC601",
+        "https://www.ozon.ru/product/3178827116/"
+      ],
+      {
+        "price": 12544.0,
+        "shop": "COSORI-Official-Online"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC601",
+        "https://www.ozon.ru/product/4894510004/"
+      ],
+      {
+        "price": 13816.0,
+        "shop": "DIGBOX.RU"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC601",
+        "https://www.ozon.ru/product/5676017345/"
+      ],
+      {
+        "price": 15056.0,
+        "shop": "COSORI Official"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC601",
+        "https://www.ozon.ru/product/5755110751/"
+      ],
+      {
+        "price": 15397.0,
+        "shop": "Официальный представитель EuroShopping"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC601",
+        "https://www.ozon.ru/product/5871545614/"
+      ],
+      {
+        "price": 29023.0,
+        "shop": "Официальный представитель EuroShopping"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC601",
+        "https://www.ozon.ru/product/5889795859/"
+      ],
+      {
+        "price": 13304.0,
+        "shop": "Логистик-Сервис"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC601",
+        "https://www.ozon.ru/product/5961903223/"
+      ],
+      {
+        "price": 13303.0,
+        "shop": "Абсолют Трейд"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC601",
+        "https://www.ozon.ru/product/6593286139/"
+      ],
+      {
+        "price": 16261.0,
+        "shop": "Lanhui3"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC601",
+        "https://www.ozon.ru/product/6694009179/"
+      ],
+      {
+        "price": 20539.0,
+        "shop": "БЭТЕЛЬ"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "L501",
+        "https://www.ozon.ru/product/4469495787/"
+      ],
+      {
+        "price": 14134.0,
+        "shop": "TechHaus"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "L501",
+        "https://www.ozon.ru/product/5603124766/"
+      ],
+      {
+        "price": 13809.0,
+        "shop": "EuroTech Home"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "L501",
+        "https://www.ozon.ru/product/5871880759/"
+      ],
+      {
+        "price": 26791.0,
+        "shop": "Официальный представитель EuroShopping"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "P585S",
+        "https://www.ozon.ru/product/3457112687/"
+      ],
+      {
+        "price": 13711.0,
+        "shop": "COSORI-Official-Online"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "P585S",
+        "https://www.ozon.ru/product/4834264441/"
+      ],
+      {
+        "price": 16399.0,
+        "shop": "DIGBOX.RU"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "P585S",
+        "https://www.ozon.ru/product/5733812698/"
+      ],
+      {
+        "price": 16439.0,
+        "shop": "DIGBOX.RU"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "P585S",
+        "https://www.ozon.ru/product/5733941848/"
+      ],
+      {
+        "price": 17666.0,
+        "shop": "COSORI OFFICIAL - официальный магазин"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "P585S",
+        "https://www.ozon.ru/product/6126021624/"
+      ],
+      {
+        "price": 16518.0,
+        "shop": "ushdkx45"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "P653",
+        "https://www.ozon.ru/product/4743565366/"
+      ],
+      {
+        "price": 25228.0,
+        "shop": "Официальный представитель EuroShopping"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "R901",
+        "https://www.ozon.ru/product/6240900756/"
+      ],
+      {
+        "price": 23214.0,
+        "shop": "Cybermart"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "R904",
+        "https://www.ozon.ru/product/5980828674/"
+      ],
+      {
+        "price": 28191.0,
+        "shop": "TechHaus"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "TF101S",
+        "https://www.ozon.ru/product/1692761978/"
+      ],
+      {
+        "price": 26327.0,
+        "shop": "TechHaus"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "TF102S",
+        "https://www.ozon.ru/product/6063652665/"
+      ],
+      {
+        "price": 21045.0,
+        "shop": "Wuhan Lezhenyi Trading Co., Ltd-3"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "未识别型号",
+        "https://www.ozon.ru/product/2515149310/"
+      ],
+      {
+        "price": 22799.0,
+        "shop": "Humaliva Germany"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "CP158",
+        "https://www.wildberries.ru/catalog/1721219145/detail.aspx"
+      ],
+      {
+        "price": 10077.0,
+        "shop": "TechHub"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "CP158",
+        "https://www.wildberries.ru/catalog/1810736163/detail.aspx"
+      ],
+      {
+        "price": 10029.0,
+        "shop": "AWSD"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "CP158",
+        "https://www.wildberries.ru/catalog/2558874387/detail.aspx"
+      ],
+      {
+        "price": 143733.0,
+        "shop": "见商品页"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "CP158",
+        "https://www.wildberries.ru/catalog/497562916/detail.aspx"
+      ],
+      {
+        "price": 10512.0,
+        "shop": "Smart Mall"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "CP158",
+        "https://www.wildberries.ru/catalog/497565877/detail.aspx"
+      ],
+      {
+        "price": 10528.0,
+        "shop": "Smart Mall"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "DC112",
+        "https://www.wildberries.ru/catalog/1809429724/detail.aspx"
+      ],
+      {
+        "price": 28079.0,
+        "shop": "AWSD"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "DC112",
+        "https://www.wildberries.ru/catalog/912367172/detail.aspx"
+      ],
+      {
+        "price": 28579.0,
+        "shop": "Smart Mall"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "DC113S",
+        "https://www.wildberries.ru/catalog/850250137/detail.aspx"
+      ],
+      {
+        "price": 26574.0,
+        "shop": "Smart Mall"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "DC601",
+        "https://www.wildberries.ru/catalog/1721356845/detail.aspx"
+      ],
+      {
+        "price": 11849.0,
+        "shop": "TechHub"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "DC601",
+        "https://www.wildberries.ru/catalog/1810742310/detail.aspx"
+      ],
+      {
+        "price": 11118.0,
+        "shop": "AWSD"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "DC601",
+        "https://www.wildberries.ru/catalog/2558874388/detail.aspx"
+      ],
+      {
+        "price": 212141.0,
+        "shop": "见商品页"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "DC601",
+        "https://www.wildberries.ru/catalog/466222652/detail.aspx"
+      ],
+      {
+        "price": 11580.0,
+        "shop": "Smart Mall"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "Dual Blaze",
+        "https://www.wildberries.ru/catalog/1542991638/detail.aspx"
+      ],
+      {
+        "price": 17990.0,
+        "shop": "digbox - Официальный дилер"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "L501",
+        "https://www.wildberries.ru/catalog/466207684/detail.aspx"
+      ],
+      {
+        "price": 6881.0,
+        "shop": "Smart Mall"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "P585S",
+        "https://www.wildberries.ru/catalog/497558041/detail.aspx"
+      ],
+      {
+        "price": 13588.0,
+        "shop": "Smart Mall"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "P681S",
+        "https://www.wildberries.ru/catalog/618163979/detail.aspx"
+      ],
+      {
+        "price": 21972.0,
+        "shop": "Elmarket"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "TF102S",
+        "https://www.wildberries.ru/catalog/466264790/detail.aspx"
+      ],
+      {
+        "price": 20974.0,
+        "shop": "Smart Mall"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "Turbo Blaze",
+        "https://www.wildberries.ru/catalog/2480540287/detail.aspx"
+      ],
+      {
+        "price": 25718.0,
+        "shop": "见商品页"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "未识别型号",
+        "https://www.wildberries.ru/catalog/1123446008/detail.aspx"
+      ],
+      {
+        "price": 4797.0,
+        "shop": "见商品页"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "CP158",
+        "https://market.yandex.ru/card/aerogril-cosori-cp158-af-chernyy/228826871738601472"
+      ],
+      {
+        "price": 10990.0,
+        "shop": "Federal Express"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "CP158",
+        "https://market.yandex.ru/card/aerogril-dlya-doma-cosori-cp158-af-55-l-multifunktsionalnyy-aerogril-bystraya-gotovka-belyy/4824540195"
+      ],
+      {
+        "price": 11048.0,
+        "shop": "WISE MALL"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "CP158",
+        "https://market.yandex.ru/card/cosori-aerogril-cp158-af-55l-1700vt-bez-masla-dlya-zdorovogo-pitaniya-belyy/5745498080"
+      ],
+      {
+        "price": 19576.0,
+        "shop": "Фабричные прямые волосы"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "DC112",
+        "https://market.yandex.ru/card/aerogril-cosori-air-fryer-turbotower-pro-caf-dc112-aeu-108l-dark-grey/6265854069"
+      ],
+      {
+        "price": 81455.0,
+        "shop": "yuchenglong"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "DC112",
+        "https://market.yandex.ru/card/aerogril-cosori-caf-dc112-chernyy/228836468352290816"
+      ],
+      {
+        "price": 28990.0,
+        "shop": "Federal Express"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "DC112",
+        "https://market.yandex.ru/card/aerogril-cosori-caf-dc112/236064654831738880"
+      ],
+      {
+        "price": 33909.0,
+        "shop": "Яндекс 商家 857590"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "DC112",
+        "https://market.yandex.ru/card/aerogril-cosori-dc112-russkaya-versiya-2-chashi-2-tena-keramicheskoye-pokrytiye-bez-pfas/260315362628177920"
+      ],
+      {
+        "price": 91431.0,
+        "shop": "huanqiumaoyi"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "DC112",
+        "https://market.yandex.ru/card/aerogril-dvukhkamernyy-cosori-turbo-tower-pro-caf-dc112-108-l-2630-vt-chernyybronza/5297193605"
+      ],
+      {
+        "price": 28488.0,
+        "shop": "WISE MALL"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "DC113S",
+        "https://market.yandex.ru/card/cosori-aerogril-turbo-tower-pro-smart-caf-dc113s-108-l-aerogril-s-dvumya-chashami-7-funktsiy-chernyy/4934799952"
+      ],
+      {
+        "price": 23844.0,
+        "shop": "WISE MALL"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "DC601",
+        "https://market.yandex.ru/card/aerogril-cosori-caf-dc601-chernyy/228832739850706944"
+      ],
+      {
+        "price": 15990.0,
+        "shop": "Federal Express"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "DC601",
+        "https://market.yandex.ru/card/aerogril-cosori-caf-dc601-chernyy/243217200172105728"
+      ],
+      {
+        "price": 15990.0,
+        "shop": "Federal Express"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "Dual Blaze",
+        "https://market.yandex.ru/card/aerogril-2-tena-cosori-dual-blaze-air-fryer-64-l-keramicheskaya-chasha/258868376653668352"
+      ],
+      {
+        "price": 45515.0,
+        "shop": "Qiaomao"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "Dual Blaze",
+        "https://market.yandex.ru/card/aerogril-2-tena-cosori-dual-blaze-air-fryer-64-l-keramicheskaya-chasha/6189124759"
+      ],
+      {
+        "price": 54274.0,
+        "shop": "Qiaomao"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "L501",
+        "https://market.yandex.ru/card/aerogril-cosori-caf-l501-47-l-s-sensornym-displeyem-7-v-1-aerogril-elektricheskiy-dlya-doma/4824540196"
+      ],
+      {
+        "price": 6965.0,
+        "shop": "WISE MALL"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "L501",
+        "https://market.yandex.ru/card/cosori-aerogril-caf-l501-seryy/4854226083"
+      ],
+      {
+        "price": 12709.0,
+        "shop": "At your service"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "P652",
+        "https://market.yandex.ru/card/aerogril-dlya-doma-cosori-caf-p652-12-v-1-s-displeyem-multifunktsionalnyy-aerogril-62-l/4824540192"
+      ],
+      {
+        "price": 9197.0,
+        "shop": "WISE MALL"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "R901",
+        "https://market.yandex.ru/card/aerogril-cosori-caf-r901-85-l-aerogril-s-dvumya-chashami-6-v-1-s-displeyem-bolshoy-aerogril-dlya-semi/6064165739"
+      ],
+      {
+        "price": 34018.0,
+        "shop": "Яндекс 商家 216884826"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "TF101SW",
+        "https://market.yandex.ru/card/cosori-aerogril-caftf101sweur-belyy/5252768160"
+      ],
+      {
+        "price": 54545.0,
+        "shop": "shanye"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "TF102S",
+        "https://market.yandex.ru/card/aerogril-cosori-dual-blaze-twin-fry-caf-tf102s-10l-moshchnost-2800-vt/4824540194"
+      ],
+      {
+        "price": 21844.0,
+        "shop": "WISE MALL"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "Turbo Blaze",
+        "https://market.yandex.ru/card/aerogril-cosori-turbo-blaze-belyy-6-litrov-keramicheskaya-chasha/6189199022"
+      ],
+      {
+        "price": 47725.0,
+        "shop": "Qiaomao"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "Turbo Blaze",
+        "https://market.yandex.ru/card/aerogril-cosori-turbo-blaze-seryy-6-litrov-keramicheskaya-chasha/6265854139"
+      ],
+      {
+        "price": 43966.0,
+        "shop": "yuchenglong"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "未识别型号",
+        "https://market.yandex.ru/card/cosori-aerogril-lite-smart-38-lt-seryy/4863733027"
+      ],
+      {
+        "price": 10863.0,
+        "shop": "Яндекс 商家 215303119"
+      }
+    ]
+  ]
+}
