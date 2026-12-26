@@ -21,12 +21,15 @@ import hmac
 import json
 import os
 import time
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data" / "products.json"
+CARD_MARKER = ROOT / "data" / ".feishu_card_sent.json"
+PRICE_STATE_FILE = ROOT / "data" / "price_watch_state.json"
 USER_TOKEN_FILE = ROOT / "feishu_user_token.json"
 TOKEN_URL = "https://open.feishu.cn/open-apis/auth/v3/tenant_access_token/internal"
 APP_TOKEN_URL = "https://open.feishu.cn/open-apis/auth/v3/app_access_token/internal"
@@ -232,13 +235,110 @@ def push_bitable(products: list[dict], replace: bool = True) -> int:
     return pushed
 
 
+def _today_cn() -> str:
+    """以北京时间判断日期，避免跨日误判。"""
+    return datetime.now(timezone(timedelta(hours=8))).date().isoformat()
+
+
+def card_already_sent_today() -> bool:
+    if not CARD_MARKER.exists():
+        return False
+    try:
+        return json.loads(CARD_MARKER.read_text(encoding="utf-8")).get("date") == _today_cn()
+    except (ValueError, OSError):
+        return False
+
+
+def mark_card_sent() -> None:
+    CARD_MARKER.parent.mkdir(parents=True, exist_ok=True)
+    CARD_MARKER.write_text(
+        json.dumps({"date": _today_cn(), "at": datetime.now().isoformat(timespec="seconds")},
+                   ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+
+
+def price_signature(products: list[dict]) -> dict:
+    """当前价格快照：以 平台+型号+链接 为键，值为到手价/店铺。"""
+    sig = {}
+    for p in products:
+        key = (p.get("platform_cn", ""), p.get("model", ""), p.get("url", ""))
+        sig[key] = {"price": p.get("price"), "shop": p.get("shop") or ""}
+    return sig
+
+
+def load_price_state() -> dict:
+    if not PRICE_STATE_FILE.exists():
+        return {}
+    try:
+        return json.loads(PRICE_STATE_FILE.read_text(encoding="utf-8"))
+    except (ValueError, OSError):
+        return {}
+
+
+def save_price_state(sig: dict, changed: bool) -> None:
+    PRICE_STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    payload = {
+        "date": _today_cn(),
+        "at": datetime.now().isoformat(timespec="seconds"),
+        "pushed": True,
+        "changed": changed,
+        "count": len(sig),
+        "prices": [[list(k), v] for k, v in sorted(sig.items(), key=lambda x: str(x[0]))],
+    }
+    PRICE_STATE_FILE.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def price_diff(old: dict, new: dict) -> dict:
+    """比较两次快照，返回新增/消失/改价条目。"""
+    added = [k for k in new if k not in old]
+    removed = [k for k in old if k not in new]
+    changed = []
+    for k in new:
+        if k in old and old[k] != new[k]:
+            changed.append((k, old[k], new[k]))
+    return {"added": added, "removed": removed, "changed": changed}
+
+
+def should_push_by_change(sig: dict, force_first: bool = True) -> tuple[bool, str, dict]:
+    """决定本次是否推送：当日首抓必推；之后仅价格变动才推。"""
+    state = load_price_state()
+    if state.get("date") != _today_cn():
+        return True, "当日首次抓取（默认推送）", {}
+    old_sig = {}
+    try:
+        old_sig = {tuple(k): v for k, v in state.get("prices", [])}
+    except (TypeError, ValueError):
+        old_sig = {}
+    diff = price_diff(old_sig, sig)
+    changed = bool(diff["added"] or diff["removed"] or diff["changed"])
+    return changed, ("价格有变动" if changed else "价格无变动"), diff
+
+
+def describe_diff(diff: dict, sig: dict) -> str:
+    if not diff:
+        return ""
+    lines = []
+    for k in diff["added"][:6]:
+        lines.append(f"• 新增 [{k[1]}] {k[0]} · {fmt_price(sig[k]['price'])}")
+    for k in diff["removed"][:6]:
+        lines.append(f"• 下架 [{k[1]}] {k[0]}")
+    for k, o, n in diff["changed"][:8]:
+        op, np = o.get("price"), n.get("price")
+        arrow = "↓" if isinstance(op, (int, float)) and isinstance(np, (int, float)) and np < op else "→"
+        lines.append(f"• 变价 [{k[1]}] {k[0]} {fmt_price(op)} {arrow} {fmt_price(np)}")
+    if len(diff["added"]) + len(diff["removed"]) + len(diff["changed"]) > 8:
+        lines.append("• ……（更多变动见看板）")
+    return "\n".join(lines)
+
+
 def sign(secret: str, timestamp: int) -> str:
     s = f"{timestamp}\n{secret}"
     h = hmac.new(s.encode("utf-8"), digestmod=hashlib.sha256).digest()
     return base64.b64encode(h).decode("utf-8")
 
 
-def push_card(products: list[dict], generated_at: str) -> None:
+def push_card(products: list[dict], generated_at: str, reason: str = "", diff_note: str = "") -> None:
     webhook = env("FEISHU_WEBHOOK")
     if not webhook:
         raise RuntimeError("缺少 FEISHU_WEBHOOK")
@@ -248,6 +348,10 @@ def push_card(products: list[dict], generated_at: str) -> None:
     cheapest = sorted([p for p in products if p["price"]], key=lambda x: x["price"])[:5]
 
     lines = [f"**采集时间**：{generated_at}", f"**有效商品**：{len(products)} 件", ""]
+    if reason:
+        lines.insert(1, f"**推送原因**：{reason}")
+    if diff_note:
+        lines += ["**本次变动**：", diff_note, ""]
     for platform, rows in by_platform.items():
         lo = min((r["price"] for r in rows if r["price"]), default=None)
         lines.append(f"• **{platform}**：{len(rows)} 件，最低 {fmt_price(lo)}")
@@ -293,14 +397,41 @@ def main() -> int:
     ap.add_argument("--test", action="store_true", help="发送测试消息")
     ap.add_argument("--append", action="store_true",
                     help="追加写入而不清理旧记录（默认先清理，避免重复堆积）")
+    ap.add_argument("--force-card", action="store_true",
+                    help="即使今天已推送过卡片也强制再推一次")
+    ap.add_argument("--change-guard", action="store_true",
+                    help="按价格变动决定是否推送：当日首抓必推，之后仅价格变动才推")
     args = ap.parse_args()
 
     products, generated_at = load_products()
     if args.test:
         products = products[:3]
+
+    sig = price_signature(products)
+    reason, diff_note = "", ""
+    if args.change_guard and not args.test and not args.force_card:
+        do_push, reason, diff = should_push_by_change(sig)
+        if not do_push:
+            print(f"[跳过] {reason}（{_today_cn()} 第 2/3 次抓取），不重复推送")
+            if args.mode == "card":
+                return 0
+        else:
+            diff_note = describe_diff(diff, sig) if diff else ""
+            print(f"[推送] {reason}" + (f"，变动 {len(diff['added'])+len(diff['removed'])+len(diff['changed'])} 处" if diff else ""))
+
     if args.mode in ("card", "both"):
-        push_card(products, generated_at)
-        print(f"[OK] 飞书卡片已推送（{len(products)} 件）")
+        skip_by_day = (not args.test and not args.force_card and not args.change_guard
+                       and card_already_sent_today())
+        if skip_by_day:
+            print(f"[跳过] 今日（{_today_cn()}）已推送过群卡片，避免重复；"
+                  "如需重发请加 --force-card")
+        else:
+            push_card(products, generated_at, reason=reason, diff_note=diff_note)
+            if not args.test:
+                mark_card_sent()
+                if args.change_guard:
+                    save_price_state(sig, changed=bool(diff_note))
+            print(f"[OK] 飞书卡片已推送（{len(products)} 件）")
     if args.mode in ("bitable", "both"):
         try:
             n = push_bitable(products, replace=not args.append)

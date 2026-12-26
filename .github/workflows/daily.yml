@@ -1,31 +1,40 @@
-name: COSORI 每日价格更新
+name: COSORI 价格看板自动采集与推送
 
-# 每天执行：UTC 01:00 = 北京时间 09:00
-# 自 2026-12-08 起全部由 GitHub Actions 采集；本地 WorkBuddy 自动化已暂停
+# 北京时间 11:00 / 16:00（UTC 03:00 / 08:00）
+# 云端全自动运行，不依赖本地电脑开机；状态文件保存在仓库中供变动守卫比对。
 on:
   schedule:
-    - cron: '0 1 * * *'
+    - cron: '0 3 * * *'
+    - cron: '0 8 * * *'
   workflow_dispatch:
+    inputs:
+      push_card:
+        description: '手动运行时是否推送飞书卡片'
+        type: boolean
+        default: false
 
 concurrency:
-  group: cosori-daily
+  group: cosori-price-dashboard
   cancel-in-progress: false
 
 permissions:
   contents: write
 
 env:
-  # 使用 Playwright 自带的 Chromium，避免依赖本机 Chrome
   COSORI_BROWSER: chromium
+  NO_PROXY: '*'
+  no_proxy: '*'
 
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 45
 
     steps:
       - name: 检出代码
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: 设置 Python
         uses: actions/setup-python@v5
@@ -33,32 +42,20 @@ jobs:
           python-version: '3.11'
           cache: pip
 
-      - name: 安装依赖与浏览器
+      - name: 安装依赖与 Chromium
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
           playwright install --with-deps chromium
 
-      - name: 采集三平台价格
-        # 实测：住宅代理对 WB 有害（498）、对 Ozon 无效（403），裸连反而 WB/Yandex 正常。
-        # 因此不注入任何代理；云端 WB 若被机房 IP 拦截，由 last_good.json 补位。
-        # 多抓几页 Yandex 作为补偿。
-        run: python scraper.py --pages 4
+      - name: 采集 WB / Yandex Market
+        run: python scraper.py --pages 2 --skip-ozon --output data/wb_ym_latest.json --no-render
 
-      - name: 合并 Ozon Seller 数据（只读）
+      - name: 读取飞书多维表格 Ozon 并生成看板
         env:
-          OZON_CLIENT_ID: ${{ secrets.OZON_CLIENT_ID }}
-          OZON_API_KEY: ${{ secrets.OZON_API_KEY }}
-          NO_PROXY: '*'
-        run: |
-          if [ -n "$OZON_CLIENT_ID" ] && [ -n "$OZON_API_KEY" ]; then
-            python ozon_seller.py --merge
-          else
-            echo "缺少 OZON_CLIENT_ID / OZON_API_KEY，跳过 Ozon Seller 合并"
-          fi
-
-      - name: 补全 Wildberries 店铺名
-        run: python enrich_shops.py
+          FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
+          FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
+        run: python dashboard_from_bitable.py --local-wb-ym data/wb_ym_latest.json --today-only
 
       - name: 统计有效商品
         id: count
@@ -67,18 +64,26 @@ jobs:
           echo "valid=$VALID" >> "$GITHUB_OUTPUT"
           echo "有效商品：$VALID 条"
 
-      - name: 持久化补位基线
+      - name: 飞书群卡片推送（变动守卫）
+        if: steps.count.outputs.valid != '0' && (github.event_name == 'schedule' || inputs.push_card)
+        env:
+          FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+          FEISHU_WEBHOOK_SECRET: ${{ secrets.FEISHU_WEBHOOK_SECRET }}
+          DASHBOARD_URL: ${{ secrets.DASHBOARD_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
+        run: python push_feishu.py --mode card --change-guard
+
+      - name: 持久化补位基线与推送状态
         if: steps.count.outputs.valid != '0'
         run: |
           cp data/products.json data/last_good.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/last_good.json
+          git add -f data/last_good.json data/price_watch_state.json data/.feishu_card_sent.json
           if git diff --cached --quiet; then
-            echo "补位基线无变化"
+            echo "状态文件无变化"
           else
-            git commit -m "chore: update price backfill baseline"
-            git push
+            git commit -m "chore: update price backfill and push state"
+            git push origin HEAD:main
           fi
 
       - name: 准备静态站点目录
@@ -93,13 +98,3 @@ jobs:
           publish_dir: ./site
           publish_branch: gh-pages
           keep_files: false
-
-      # 飞书群卡片推送已全部交给本地 WorkBuddy 自动化（每天 10:00 / 16:00 各一次）。
-      # 云端不再推送，避免与本地重复、每天超过两条通知。
-      # 此步骤保留但强制不执行，方便日后需要时改回 if 条件即可恢复。
-      - name: 推送飞书群卡片（已停用）
-        if: false
-        env:
-          FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
-          DASHBOARD_URL: ${{ secrets.DASHBOARD_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
-        run: python push_feishu.py --mode card

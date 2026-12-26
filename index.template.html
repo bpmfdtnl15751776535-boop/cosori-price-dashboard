@@ -4,6 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>COSORI 空气炸锅 · 三平台到手价对比</title>
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
 <style>
   :root{
     --bg:#f6f7f9; --surface:#ffffff; --surface-2:#f0f2f5; --line:#e3e6eb;
@@ -30,6 +31,12 @@
   .tab{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:8px;
        padding:7px 13px;cursor:pointer;font-size:13px}
   .tab.active{background:var(--accent-soft);border-color:#b7cdfd;color:var(--accent);font-weight:600}
+  .filters{display:flex;gap:6px;flex-wrap:wrap}
+  .filter{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:8px;
+       padding:7px 11px;cursor:pointer;font-size:12.5px;white-space:nowrap}
+  .filter:hover{border-color:#b7cdfd;color:var(--accent)}
+  .filter.active{background:#fff1f0;border-color:#fecdca;color:var(--red);font-weight:600}
+  .filter small{margin-left:3px;font-size:11px;opacity:.75}
   .grow{flex:1}
   input,select{border:1px solid var(--line);background:var(--surface);color:var(--text);
        border-radius:8px;padding:8px 11px;font-size:13px;outline:none}
@@ -90,6 +97,11 @@
   <div class="panel">
     <div class="toolbar">
       <div class="tabs" id="tabs"></div>
+      <div class="filters">
+        <button class="filter" id="f-other" title="只看其他卖家；再次点击恢复全部">其他卖家 <small id="n-other"></small></button>
+        <button class="filter" id="f-own" title="只看我司店铺与客户店铺；再次点击恢复全部">我司及客户店铺 <small id="n-own"></small></button>
+        <button class="filter" id="f-low" title="只看低于对应 MSRP 的商品；再次点击恢复全部">低于 MSRP <small id="n-low"></small></button>
+      </div>
       <div class="grow"></div>
       <input id="search" placeholder="搜索型号 / 商品名 / 店铺" style="min-width:240px" />
       <select id="sort">
@@ -116,7 +128,7 @@
     价格单位为俄罗斯卢布（₽）。“到手价”取平台搜索页展示的当前成交价（含平台/银行卡折扣）；原价取划线价，未展示则为 “—”。<br />
     “卖家类型”按已知名单归类：我司本土店 / 我司跨境店 / 客户店铺 / 其他卖家；Yandex 店铺名来自搜索页商家 ID。<br />
     低价预警：DC601 15,990 / DC112 28,990 / CP158 10,990 / P585S 17,990 / R901 20,990（₽）；低于对应 MSRP 的商品标注“低于 MSRP”并置顶。<br />
-    数据由本地爬虫采集，平台页面随时可能变化；若某平台被反爬拦截，会在上方提示中配置代理后重新运行采集脚本。
+    数据来自飞书多维表格「COSORI市场价格监控」，由各采集工具更新；价格以表格中采集时间为准，平台页面随时可能变化。
   </div>
 </div>
 
@@ -133,6 +145,8 @@ const MSRP = {DC601:15990, DC112:28990, CP158:10990, P585S:17990, R901:20990};
 let active = "all";
 let keyword = "";
 let sortBy = "price-asc";
+let sellerFilter = "all";   // all / other（其他卖家） / own（我司店铺及客户店铺）
+let lowOnly = false;
 
 function isLowPrice(p){
   const m = MSRP[p.model];
@@ -154,18 +168,22 @@ function badge(p){
   if(p.platform === "yandex") return '<span class="badge b-ym">Yandex Market</span>';
   return '<span class="badge b-oz">Ozon</span>';
 }
-function sellerType(p){
+function sellerInfo(p){
   const v = p.seller_type;
-  if(v === "我司本土店" || v === "我司跨境店" || v === "客户店铺" || v === "其他卖家"){
-    const cls = v === "我司本土店" ? "st-local" : v === "我司跨境店" ? "st-cross" : v === "客户店铺" ? "st-customer" : "st-other";
-    return `<span class="stype ${cls}">${v}</span>`;
-  }
-  const shop=(p.shop||"").toLowerCase(), url=(p.seller_url||"").toLowerCase();
-  if(url.includes("cosori-official-online")) return '<span class="stype st-cross">我司跨境店</span>';
-  if(url.includes("cosori-official") || (p.platform === "ozon" && shop.includes("本店自售"))) return '<span class="stype st-local">我司本土店</span>';
-  const customers=["techhub","awsd","wise mall","wiswmall","wamallb","smart mall","federal express","absolyut-treyd","абсолют трейд","супер-центр"];
-  if(customers.some(k=>shop.includes(k)||url.includes(k))) return '<span class="stype st-customer">客户店铺</span>';
-  return '<span class="stype st-other">其他卖家</span>';
+  if(v === "我司本土店") return {key:"own", label:v, cls:"st-local"};
+  if(v === "我司跨境店") return {key:"own", label:v, cls:"st-cross"};
+  if(v === "客户店铺") return {key:"own", label:v, cls:"st-customer"};
+  if(v === "其他卖家") return {key:"other", label:v, cls:"st-other"};
+  const shop=(p.shop||"").toLowerCase().replace(/[\s_]+/g," "), url=(p.seller_url||"").toLowerCase();
+  if(shop.includes("cosori-official-online") || url.includes("cosori-official-online")) return {key:"own", label:"我司跨境店", cls:"st-cross"};
+  if(shop.includes("cosori official") || (url.includes("cosori-official") && !url.includes("online"))) return {key:"own", label:"我司本土店", cls:"st-local"};
+  const customers=["techhub","awsd","wise mall","wiswmall","wamallb","smart mall","federal express","absolyut-treyd","абсолют трейд","супер-центр","логистик-сервис"];
+  if(customers.some(k=>shop.includes(k)||url.includes(k))) return {key:"own", label:"客户店铺", cls:"st-customer"};
+  return {key:"other", label:"其他卖家", cls:"st-other"};
+}
+function sellerType(p){
+  const s = sellerInfo(p);
+  return `<span class="stype ${s.cls}">${s.label}</span>`;
 }
 const minByModel = {};
 for(const p of ok){
@@ -186,12 +204,23 @@ function render(){
   }).join("");
   document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{active=b.dataset.key;render()});
 
+  // 筛选按钮计数跟随当前平台标签；再次点击已生效的按钮即恢复全部
+  const scoped = ok.filter(p => active === "all" || p.platform === active);
+  document.getElementById("n-other").textContent = `(${scoped.filter(p=>sellerInfo(p).key==="other").length})`;
+  document.getElementById("n-own").textContent = `(${scoped.filter(p=>sellerInfo(p).key==="own").length})`;
+  document.getElementById("n-low").textContent = `(${scoped.filter(isLowPrice).length})`;
+  document.getElementById("f-other").classList.toggle("active", sellerFilter === "other");
+  document.getElementById("f-own").classList.toggle("active", sellerFilter === "own");
+  document.getElementById("f-low").classList.toggle("active", lowOnly);
+
   const notes = blocked.map(p=>`<b>${p.platform_cn}</b>：${p.note}`);
   document.getElementById("notice").innerHTML = notes.length
     ? `<div class="notice">⚠ ${notes.join("<br>")}</div>` : "";
 
   let rows = ok.filter(p=>{
     if(active !== "all" && p.platform !== active) return false;
+    if(sellerFilter !== "all" && sellerInfo(p).key !== sellerFilter) return false;
+    if(lowOnly && !isLowPrice(p)) return false;
     if(keyword){
       const hay = (p.title+" "+p.model+" "+p.shop+" "+(p.seller_type||"")).toLowerCase();
       if(!hay.includes(keyword.toLowerCase())) return false;
@@ -227,6 +256,10 @@ function render(){
 }
 document.getElementById("search").addEventListener("input",e=>{keyword=e.target.value;render()});
 document.getElementById("sort").addEventListener("change",e=>{sortBy=e.target.value;render()});
+function toggleSeller(key){ sellerFilter = sellerFilter === key ? "all" : key; render(); }
+document.getElementById("f-other").onclick = () => toggleSeller("other");
+document.getElementById("f-own").onclick = () => toggleSeller("own");
+document.getElementById("f-low").onclick = () => { lowOnly = !lowOnly; render(); };
 render();
 </script>
 </body>
