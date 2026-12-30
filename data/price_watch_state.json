@@ -1,9 +1,9 @@
 {
   "date": "2026-12-30",
-  "at": "2026-12-30T03:37:01",
+  "at": "2026-12-30T11:38:03",
   "pushed": true,
   "changed": true,
-  "count": 61,
+  "count": 81,
   "prices": [
     [
       [
@@ -392,13 +392,222 @@
     ],
     [
       [
+        "Wildberries",
+        "CP158",
+        "https://www.wildberries.ru/catalog/1810736163/detail.aspx"
+      ],
+      {
+        "price": 10354.0,
+        "shop": "AWSD"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "CP158",
+        "https://www.wildberries.ru/catalog/497562916/detail.aspx"
+      ],
+      {
+        "price": 10754.0,
+        "shop": "Smart Mall"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "CP158",
+        "https://www.wildberries.ru/catalog/497565877/detail.aspx"
+      ],
+      {
+        "price": 10770.0,
+        "shop": "Smart Mall"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "DC112",
+        "https://www.wildberries.ru/catalog/1809429724/detail.aspx"
+      ],
+      {
+        "price": 27858.0,
+        "shop": "AWSD"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "DC112",
+        "https://www.wildberries.ru/catalog/2700708602/detail.aspx"
+      ],
+      {
+        "price": 250552.0,
+        "shop": "见商品页"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "DC112",
+        "https://www.wildberries.ru/catalog/912367172/detail.aspx"
+      ],
+      {
+        "price": 28358.0,
+        "shop": "Smart Mall"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "DC113S",
+        "https://www.wildberries.ru/catalog/850250137/detail.aspx"
+      ],
+      {
+        "price": 26368.0,
+        "shop": "Smart Mall"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "DC601",
+        "https://www.wildberries.ru/catalog/1810742310/detail.aspx"
+      ],
+      {
+        "price": 11391.0,
+        "shop": "AWSD"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "DC601",
+        "https://www.wildberries.ru/catalog/466222652/detail.aspx"
+      ],
+      {
+        "price": 11847.0,
+        "shop": "Smart Mall"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "Dual Blaze",
+        "https://www.wildberries.ru/catalog/1542991638/detail.aspx"
+      ],
+      {
+        "price": 17990.0,
+        "shop": "digbox - Официальный дилер"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "L501",
+        "https://www.wildberries.ru/catalog/466207684/detail.aspx"
+      ],
+      {
+        "price": 7039.0,
+        "shop": "Smart Mall"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "P585S",
+        "https://www.wildberries.ru/catalog/497558041/detail.aspx"
+      ],
+      {
+        "price": 13901.0,
+        "shop": "Smart Mall"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "P681S",
+        "https://www.wildberries.ru/catalog/618163979/detail.aspx"
+      ],
+      {
+        "price": 21972.0,
+        "shop": "Elmarket"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "TF102S",
+        "https://www.wildberries.ru/catalog/466264790/detail.aspx"
+      ],
+      {
+        "price": 20812.0,
+        "shop": "Smart Mall"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "Turbo Blaze",
+        "https://www.wildberries.ru/catalog/2558796311/detail.aspx"
+      ],
+      {
+        "price": 53782.0,
+        "shop": "见商品页"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "Turbo Blaze",
+        "https://www.wildberries.ru/catalog/2699349971/detail.aspx"
+      ],
+      {
+        "price": 115739.0,
+        "shop": "见商品页"
+      }
+    ],
+    [
+      [
+        "Wildberries",
+        "未识别型号",
+        "https://www.wildberries.ru/catalog/1123446008/detail.aspx"
+      ],
+      {
+        "price": 5099.0,
+        "shop": "见商品页"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "CP158",
+        "https://market.yandex.ru/card/aerogril-cosori-air-fryer-cp158-af-55l-black/6183911525"
+      ],
+      {
+        "price": 11191.0,
+        "shop": "Супер-центр"
+      }
+    ],
+    [
+      [
         "Yandex Market",
         "CP158",
         "https://market.yandex.ru/card/aerogril-cosori-cp158-af-chernyy/228826871738601472"
       ],
       {
-        "price": 9990.0,
+        "price": 10990.0,
         "shop": "Federal Express"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "CP158",
+        "https://market.yandex.ru/card/aerogril-cosori-cp158-dlya-doma-russkaya-versiya-55-l-11-programm-keramicheskoye-pokrytiye-bez-pfas/258868374023831553"
+      ],
+      {
+        "price": 31195.0,
+        "shop": "Hanxu"
       }
     ],
     [
@@ -416,22 +625,22 @@
       [
         "Yandex Market",
         "CP158",
-        "https://market.yandex.ru/card/cosori-aerogril-cp158-af-krasnyy/5220625413"
+        "https://market.yandex.ru/card/cosori-aerogril-cp158-af-55l-1700vt-bez-masla-dlya-zdorovogo-pitaniya-belyy/246976386269839360"
       ],
       {
-        "price": 36471.0,
-        "shop": "shanye"
+        "price": 37924.0,
+        "shop": "Тихий Блик"
       }
     ],
     [
       [
         "Yandex Market",
-        "DC112",
-        "https://market.yandex.ru/card/aerogril-cosori-air-fryer-turbotower-pro-caf-dc112-aeu-108l-dark-grey/6265854069"
+        "CP158",
+        "https://market.yandex.ru/card/cosori-aerogril-cp158-af-55l-1700vt-bez-masla-dlya-zdorovogo-pitaniya-belyy/5745498080"
       ],
       {
-        "price": 82054.0,
-        "shop": "yuchenglong"
+        "price": 19576.0,
+        "shop": "Яндекс Маркет / 第三方卖家"
       }
     ],
     [
@@ -441,8 +650,19 @@
         "https://market.yandex.ru/card/aerogril-cosori-caf-dc112-chernyy/228836468352290816"
       ],
       {
-        "price": 28991.0,
+        "price": 27990.0,
         "shop": "Federal Express"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "DC112",
+        "https://market.yandex.ru/card/aerogril-cosori-dc112-russkaya-versiya-2-chashi-2-tena-keramicheskoye-pokrytiye-bez-pfas/258868382005661696"
+      ],
+      {
+        "price": 76545.0,
+        "shop": "Hanxu"
       }
     ],
     [
@@ -493,11 +713,11 @@
       [
         "Yandex Market",
         "DC601",
-        "https://market.yandex.ru/card/cosori-aerogril-caf-dc601-6l1700vt-sensornyy-ekran-frityurnitsa-bez-masla-air-fryer-chernyy/232433903766683649"
+        "https://market.yandex.ru/card/aerogril-cosori-caf-dc601-9-v-1-bez-masla-6-l-frityurnitsa-bez-masla-1725-vt-bystraya-gotovka/6183787280"
       ],
       {
-        "price": 37852.0,
-        "shop": "huanqiumaoyi"
+        "price": 15545.0,
+        "shop": "Супер-центр"
       }
     ],
     [
@@ -508,29 +728,7 @@
       ],
       {
         "price": 44236.0,
-        "shop": "taiyongli"
-      }
-    ],
-    [
-      [
-        "Yandex Market",
-        "DC601",
-        "https://market.yandex.ru/card/cosori-aerogril-elektricheskiy-turboblaze-caf-dc601-6-l-keramicheskoye-pokrytiye/262985829352689665"
-      ],
-      {
-        "price": 32480.0,
-        "shop": "taiyongli"
-      }
-    ],
-    [
-      [
-        "Yandex Market",
-        "Dual Blaze",
-        "https://market.yandex.ru/card/aerogril-2-tena-cosori-dual-blaze-air-fryer-64-l-keramicheskaya-chasha/262985822025256960"
-      ],
-      {
-        "price": 38924.0,
-        "shop": "taiyongli"
+        "shop": "suoxiang"
       }
     ],
     [
@@ -613,12 +811,12 @@
     [
       [
         "Yandex Market",
-        "R901",
-        "https://market.yandex.ru/card/aerogril-cosori-caf-r901-85-l-aerogril-s-dvumya-chashami-6-v-1-s-displeyem-bolshoy-aerogril-dlya-semi/6064165739"
+        "TF102S",
+        "https://market.yandex.ru/card/aerogril-cosori-dual-blaze-twin-fry-caf-tf102s-10l-moshchnost-2800-vt/6183979174"
       ],
       {
-        "price": 34178.0,
-        "shop": "AEMlu"
+        "price": 24795.0,
+        "shop": "Супер-центр"
       }
     ],
     [
@@ -652,6 +850,28 @@
       {
         "price": 40332.0,
         "shop": "qian xiaoying"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "Turbo Blaze",
+        "https://market.yandex.ru/card/aerogril-cosori-turbo-blaze-seryy-6-litrov-keramicheskaya-chasha/258868375282106368"
+      ],
+      {
+        "price": 40000.0,
+        "shop": "yuchenglong"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "Turbo Blaze",
+        "https://market.yandex.ru/card/aerogril-cosori-turbo-blaze-seryy-6-litrov-keramicheskaya-chasha/6265854139"
+      ],
+      {
+        "price": 44288.0,
+        "shop": "yuchenglong"
       }
     ],
     [
