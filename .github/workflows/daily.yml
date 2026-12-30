@@ -50,6 +50,53 @@ jobs:
       - name: 采集 WB / Yandex Market
         run: python scraper.py --pages 2 --skip-ozon --output data/wb_ym_latest.json --no-render
 
+      - name: 本机当日 WB/YM 补位（云端 WB 被反爬拦截时）
+        run: |
+          python - <<'PY'
+          import json, os, shutil
+          from datetime import datetime, timezone, timedelta
+          d = json.load(open('data/wb_ym_latest.json', encoding='utf-8'))
+          items = d.get('products', []) if isinstance(d, dict) else d
+          wb = [p for p in items if p.get('platform_cn') == 'Wildberries' and p.get('status') == 'ok']
+          if len(wb) >= 5:
+              print(f'云端 WB 正常（{len(wb)} 条），无需补位')
+          else:
+              path = 'data/wb_ym_local.json'
+              if not os.path.exists(path):
+                  print('无本机补位数据')
+              else:
+                  loc = json.load(open(path, encoding='utf-8'))
+                  iso = loc.get('generated_iso', '')
+                  bj = timezone(timedelta(hours=8))
+                  day = datetime.fromisoformat(iso.replace('Z', '+00:00')).astimezone(bj).date() if iso else None
+                  if day != datetime.now(bj).date():
+                      print(f'本机补位数据非当日（{day}），跳过')
+                  else:
+                      shutil.copy2(path, 'data/wb_ym_latest.json')
+                      print(f'已用本机当日补位数据覆盖：{len(loc.get("products", []))} 条')
+          PY
+
+      - name: 采集完整性闸门（不足则不生成不推送）
+        run: |
+          python - <<'PY'
+          import json
+          from datetime import datetime, timezone, timedelta
+          d = json.load(open('data/wb_ym_latest.json', encoding='utf-8'))
+          items = d.get('products', []) if isinstance(d, dict) else d
+          bj = timezone(timedelta(hours=8))
+          iso = d.get('generated_iso', '') if isinstance(d, dict) else ''
+          day = (datetime.fromisoformat(iso.replace('Z', '+00:00')).astimezone(bj).date()
+                 if iso else None)
+          ok = [p for p in items if p.get('status') == 'ok']
+          wb = [p for p in ok if p.get('platform_cn') == 'Wildberries']
+          ym = [p for p in ok if p.get('platform_cn') == 'Yandex Market']
+          print(f'采集日期 {day}：WB {len(wb)} / YM {len(ym)}')
+          if day != datetime.now(bj).date():
+              raise SystemExit('采集数据非当日，终止本次运行（不生成看板、不推送飞书卡片）')
+          if len(wb) < 5 or len(ym) < 5:
+              raise SystemExit('采集不完整，终止本次运行（不生成看板、不推送飞书卡片）')
+          PY
+
       - name: 读取飞书多维表格 Ozon 并生成看板
         env:
           FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
