@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-29",
-  "at": "2026-12-29T10:35:27",
+  "date": "2026-12-30",
+  "at": "2026-12-30T03:21:15",
   "pushed": true,
   "changed": false,
-  "count": 83,
+  "count": 61,
   "prices": [
     [
       [
@@ -12,7 +12,7 @@
         "https://www.ozon.ru/product/cosori-aerogril-ay6577-seryy-6132417430/"
       ],
       {
-        "price": 39773.0,
+        "price": 40213.0,
         "shop": "CKR TRADE"
       }
     ],
@@ -34,7 +34,7 @@
         "https://www.ozon.ru/product/aerofrityurnitsa-cosori-premium-1700-vt-5-5-l-belaya-1859514963/"
       ],
       {
-        "price": 33769.0,
+        "price": 32987.0,
         "shop": "BF39"
       }
     ],
@@ -45,7 +45,7 @@
         "https://www.ozon.ru/product/aerofrityurnitsa-cosori-premium-1700-vt-5-5-l-krasnaya-1859534597/"
       ],
       {
-        "price": 40022.0,
+        "price": 39095.0,
         "shop": "BF39"
       }
     ],
@@ -56,7 +56,7 @@
         "https://www.ozon.ru/product/aerofrityurnitsa-cosori-premium-cp158-af-rxb-1700-vt-5-5-l-chernaya-1859570803/"
       ],
       {
-        "price": 37079.0,
+        "price": 36221.0,
         "shop": "BF39"
       }
     ],
@@ -67,7 +67,7 @@
         "https://www.ozon.ru/product/aerofrityurnitsa-cosori-premium-sinyaya-cp158-af-rxl-1859515315/"
       ],
       {
-        "price": 38534.0,
+        "price": 37642.0,
         "shop": "BF39"
       }
     ],
@@ -78,8 +78,19 @@
         "https://www.ozon.ru/product/aerogril-cosori-cp158-dlya-doma-russkaya-versiya-5-5-l-11-programm-keramicheskoe-pokrytie-bez-pfas-5677026674/"
       ],
       {
-        "price": 9427.0,
-        "shop": "COSORI Official"
+        "price": 9305.0,
+        "shop": "Абсолют Трейд"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "CP158",
+        "https://www.ozon.ru/product/aerogril-cp158-af-5-5l-1700vt-sensornyy-ekran-mnogofunktsionalnyy-air-fryer-bez-masla-chernyy-5251309856/"
+      ],
+      {
+        "price": 8784.0,
+        "shop": "Nan Jing6"
       }
     ],
     [
@@ -89,107 +100,8 @@
         "https://www.ozon.ru/product/cosori-aerogril-cosori-frit-z-b085y464mr-1-chernyy-2858640843/"
       ],
       {
-        "price": 20372.0,
+        "price": 20399.0,
         "shop": "Eko Shop"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "CP158",
-        "https://www.ozon.ru/product/cosori-aerogril-cp158-af-5-5l-1700vt-bez-masla-dlya-zdorovogo-pitaniya-belyy-3457226985/"
-      ],
-      {
-        "price": 9751.0,
-        "shop": "COSORI-Official-Online"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "CP158",
-        "https://www.ozon.ru/product/cosori-aerogril-cp158-af-5-5l-1700vt-sensornyy-ekran-mnogofunktsionalnyy-air-fryer-bez-masla-chernyy-3167515577/"
-      ],
-      {
-        "price": 9751.0,
-        "shop": "COSORI-Official-Online"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "CP158",
-        "https://www.ozon.ru/product/cosori-aerogril-cp158-af-bordovyy-6043464761/"
-      ],
-      {
-        "price": 8267.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "CP158",
-        "https://www.ozon.ru/product/cosori-aerogril-cp158-af-bordovyy-6723630519/"
-      ],
-      {
-        "price": 7604.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "CP158",
-        "https://www.ozon.ru/product/cosori-aerogril-cp158-af-bordovyy-6723631939/"
-      ],
-      {
-        "price": 7715.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "CP158",
-        "https://www.ozon.ru/product/cosori-aerogril-cp158-af-bordovyy-6723632696/"
-      ],
-      {
-        "price": 7715.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "CP158",
-        "https://www.ozon.ru/product/cosori-aerogril-cp158-af-bordovyy-6723633924/"
-      ],
-      {
-        "price": 7715.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "CP158",
-        "https://www.ozon.ru/product/cosori-aerogril-cs158-af-chernyy-6043466913/"
-      ],
-      {
-        "price": 8706.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "CP158",
-        "https://www.ozon.ru/product/cosori-aerogril-cs158-af-chernyy-6723632220/"
-      ],
-      {
-        "price": 7659.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
       }
     ],
     [
@@ -199,30 +111,8 @@
         "https://www.ozon.ru/product/cosori-aerogril-elektricheskiy-cp158-af-5-5-l-11-programm-5889780075/"
       ],
       {
-        "price": 8915.0,
+        "price": 8793.0,
         "shop": "Логистик-Сервис"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "CP158",
-        "https://www.ozon.ru/product/cosori-aerogril-elektricheskiy-cp158-af-5-5-l-11-programm-5961903096/"
-      ],
-      {
-        "price": 8914.0,
-        "shop": "Абсолют Трейд"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "CP158",
-        "https://www.ozon.ru/product/cosori-aerogril-premium-cp158-af-rxe-1700-vt-5-5-l-6132417325/"
-      ],
-      {
-        "price": 51751.0,
-        "shop": "CKR TRADE"
       }
     ],
     [
@@ -232,8 +122,30 @@
         "https://www.ozon.ru/product/cosori-aerogril-sicak-hava-fritozu-5-5l-korichnevo-krasnyy-4267040999/"
       ],
       {
-        "price": 65349.0,
+        "price": 65596.0,
         "shop": "ALP STORE"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "CP158",
+        "https://www.ozon.ru/product/cp158-af-5-5-l-11-programm-5961903096/"
+      ],
+      {
+        "price": 8792.0,
+        "shop": "Абсолют Трейд"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "CP158",
+        "https://www.ozon.ru/product/cp158-af-5-5l-1700vt-sensornyy-ekran-mnogofunktsionalnyy-air-fryer-bez-masla-chernyy-3167515577/"
+      ],
+      {
+        "price": 8167.0,
+        "shop": "Логистик-Сервис"
       }
     ],
     [
@@ -243,7 +155,7 @@
         "https://www.ozon.ru/product/cosori-aerogril-cp258-af-serebristyy-1871004628/"
       ],
       {
-        "price": 34272.0,
+        "price": 34318.0,
         "shop": "EuroStore(VN)"
       }
     ],
@@ -254,7 +166,7 @@
         "https://www.ozon.ru/product/aerogril-cosori-air-fryer-turbotower-pro-10-8l-3-tena-2-chashi-keramika-2842834412/"
       ],
       {
-        "price": 28419.0,
+        "price": 27401.0,
         "shop": "DIGBOX.RU"
       }
     ],
@@ -262,44 +174,22 @@
       [
         "Ozon",
         "DC112",
-        "https://www.ozon.ru/product/aerogril-cosori-dc112-russkaya-versiya-2-chashi-2-tena-keramicheskoe-pokrytie-bez-pfas-5676261092/"
+        "https://www.ozon.ru/product/caf-dc112-chernyy-3168670914/"
       ],
       {
-        "price": 29639.0,
-        "shop": "COSORI Official"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "DC112",
-        "https://www.ozon.ru/product/cosori-aerogril-caf-dc112-chernyy-3168670914/"
-      ],
-      {
-        "price": 27272.0,
-        "shop": "COSORI-Official-Online"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "DC112",
-        "https://www.ozon.ru/product/cosori-aerogril-elektricheskiy-caf-dc112-10-8-l-2-tena-keramicheskoe-pokrytie-5961903091/"
-      ],
-      {
-        "price": 27906.0,
-        "shop": "Абсолют Трейд"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "DC112",
-        "https://www.ozon.ru/product/cosori-aerogril-elektricheskiy-caf-dc112-10-8-l-2-tena-keramicheskoe-pokrytie-5961903095/"
-      ],
-      {
-        "price": 27907.0,
+        "price": 27333.0,
         "shop": "Логистик-Сервис"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC112",
+        "https://www.ozon.ru/product/dc112-russkaya-versiya-2-chashi-2-tena-keramicheskoe-pokrytie-bez-pfas-5676261092/"
+      ],
+      {
+        "price": 27995.0,
+        "shop": "Абсолют Трейд"
       }
     ],
     [
@@ -309,7 +199,7 @@
         "https://www.ozon.ru/product/aerofrityurnitsa-cosori-turboblaze-chef-edition-1725-vt-6-l-1859534722/"
       ],
       {
-        "price": 38970.0,
+        "price": 38068.0,
         "shop": "BF39"
       }
     ],
@@ -317,10 +207,10 @@
       [
         "Ozon",
         "DC601",
-        "https://www.ozon.ru/product/aerogril-cosori-turbo-blaze-seryy-6-litrov-keramicheskaya-chasha-4894510004/"
+        "https://www.ozon.ru/product/aerogril-cosori-turbo-blaze-belyy-6-litrov-keramicheskaya-chasha-5231172479/"
       ],
       {
-        "price": 13899.0,
+        "price": 14990.0,
         "shop": "DIGBOX.RU"
       }
     ],
@@ -328,87 +218,10 @@
       [
         "Ozon",
         "DC601",
-        "https://www.ozon.ru/product/aerogril-cosori-turboblaze-dc601-russkaya-versiya-6-l-9-programm-dc-motor-keramicheskoe-pokrytie-5676017345/"
+        "https://www.ozon.ru/product/caf-dc601-6l-1700vt-sensornyy-ekran-frityurnitsa-bez-masla-air-fryer-belyy-3167903421/"
       ],
       {
-        "price": 14838.0,
-        "shop": "COSORI Official"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "DC601",
-        "https://www.ozon.ru/product/cosori-aerogril-caf-dc601-6l-1700vt-sensornyy-ekran-frityurnitsa-bez-masla-air-fryer-belyy-3178827116/"
-      ],
-      {
-        "price": 13528.0,
-        "shop": "COSORI-Official-Online"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "DC601",
-        "https://www.ozon.ru/product/cosori-aerogril-caf-dc601-6l-1700vt-sensornyy-ekran-frityurnitsa-bez-masla-air-fryer-chernyy-3167903421/"
-      ],
-      {
-        "price": 13528.0,
-        "shop": "COSORI-Official-Online"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "DC601",
-        "https://www.ozon.ru/product/cosori-aerogril-caf-dc601-seryy-serebristyy-6770219678/"
-      ],
-      {
-        "price": 12652.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "DC601",
-        "https://www.ozon.ru/product/cosori-aerogril-caf-dc601-seryy-serebristyy-6779070922/"
-      ],
-      {
-        "price": 12652.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "DC601",
-        "https://www.ozon.ru/product/cosori-aerogril-caf-dc601-seryy-serebristyy-6789516944/"
-      ],
-      {
-        "price": 12652.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "DC601",
-        "https://www.ozon.ru/product/cosori-aerogril-caf-dc601-seryy-serebristyy-6791448986/"
-      ],
-      {
-        "price": 12652.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "DC601",
-        "https://www.ozon.ru/product/cosori-aerogril-elektricheskiy-turboblaze-caf-dc601-6-l-keramicheskoe-pokrytie-5889795859/"
-      ],
-      {
-        "price": 13387.0,
+        "price": 13558.0,
         "shop": "Логистик-Сервис"
       }
     ],
@@ -416,10 +229,32 @@
       [
         "Ozon",
         "DC601",
-        "https://www.ozon.ru/product/cosori-aerogril-elektricheskiy-turboblaze-caf-dc601-6-l-keramicheskoe-pokrytie-5961903223/"
+        "https://www.ozon.ru/product/caf-dc601-6l-1700vt-sensornyy-ekran-frityurnitsa-bez-masla-air-fryer-belyy-3178827116/"
       ],
       {
-        "price": 13386.0,
+        "price": 13558.0,
+        "shop": "Логистик-Сервис"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC601",
+        "https://www.ozon.ru/product/cosori-aerogril-turboblaze-caf-dc601-keu-chernyy-cherno-seryy-5755110751/"
+      ],
+      {
+        "price": 15560.0,
+        "shop": "Официальный представитель EuroShopping"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "DC601",
+        "https://www.ozon.ru/product/turboblaze-dc601-russkaya-versiya-6-l-9-programm-dc-motor-keramicheskoe-pokrytie-5676017345/"
+      ],
+      {
+        "price": 13711.0,
         "shop": "Абсолют Трейд"
       }
     ],
@@ -430,7 +265,7 @@
         "https://www.ozon.ru/product/aerogril-2-tena-cosori-dual-blaze-air-fryer-6-4-l-keramicheskaya-chasha-4834264441/"
       ],
       {
-        "price": 16388.0,
+        "price": 15994.0,
         "shop": "DIGBOX.RU"
       }
     ],
@@ -441,8 +276,8 @@
         "https://www.ozon.ru/product/aerogril-2-tena-cosori-dual-blaze-air-fryer-6-4-l-keramicheskaya-chasha-belyy-5733812698/"
       ],
       {
-        "price": 16437.0,
-        "shop": "DIGBOX.RU"
+        "price": 16042.0,
+        "shop": "COSORI OFFICIAL - официальный магазин"
       }
     ],
     [
@@ -452,8 +287,19 @@
         "https://www.ozon.ru/product/aerogril-cosori-dual-blaze-6-4l-2-tena-keramicheskaya-chasha-belyy-5733941848/"
       ],
       {
-        "price": 17629.0,
+        "price": 17078.0,
         "shop": "COSORI OFFICIAL - официальный магазин"
+      }
+    ],
+    [
+      [
+        "Ozon",
+        "Dual Blaze",
+        "https://www.ozon.ru/product/dual-blaze-caf-p585-6-4l-360-nagrev-bez-masla-s-360-thermoiq-temno-seryy-3457112687/"
+      ],
+      {
+        "price": 13764.0,
+        "shop": "Логистик-Сервис"
       }
     ],
     [
@@ -463,7 +309,7 @@
         "https://www.ozon.ru/product/cosori-aerogril-h111-seryy-1919962324/"
       ],
       {
-        "price": 21969.0,
+        "price": 21999.0,
         "shop": "EuroStore(VN)"
       }
     ],
@@ -474,7 +320,7 @@
         "https://www.ozon.ru/product/aerofrityurnitsa-cosori-black-l501-keue-1500-vt-4-7-l-1859514736/"
       ],
       {
-        "price": 32886.0,
+        "price": 32124.0,
         "shop": "BF39"
       }
     ],
@@ -485,7 +331,7 @@
         "https://www.ozon.ru/product/cosori-aerogril-caf-l501-4-7-l-7-v-1-bez-masla-do-85-zhira-dlya-1-4-chelovek-chernyy-5282307481/"
       ],
       {
-        "price": 12468.0,
+        "price": 12500.0,
         "shop": "52linn"
       }
     ],
@@ -496,7 +342,7 @@
         "https://www.ozon.ru/product/cosori-aerogril-caf-l501-4-7-l-7-v-1-bez-masla-do-85-zhira-dlya-1-4-chelovek-chernyy-6178340197/"
       ],
       {
-        "price": 14165.0,
+        "price": 14202.0,
         "shop": "A2"
       }
     ],
@@ -507,7 +353,7 @@
         "https://www.ozon.ru/product/cosori-aerogril-caf-l501-4-7-l-7-v-1-bez-masla-do-85-zhira-dlya-1-4-chelovek-chernyy-6178341154/"
       ],
       {
-        "price": 14165.0,
+        "price": 14202.0,
         "shop": "A2"
       }
     ],
@@ -518,129 +364,8 @@
         "https://www.ozon.ru/product/cosori-aerogril-caf-p583s-ktr-6-4-l-chernyy-3781486524/"
       ],
       {
-        "price": 46975.0,
+        "price": 47037.0,
         "shop": "ALAN GLOBAL"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "P585S",
-        "https://www.ozon.ru/product/cosori-aerogril-caf-p585s-aeu-temno-seryy-6704492593/"
-      ],
-      {
-        "price": 14506.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "P585S",
-        "https://www.ozon.ru/product/cosori-aerogril-caf-p585s-aeu-temno-seryy-6753446861/"
-      ],
-      {
-        "price": 14506.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "P585S",
-        "https://www.ozon.ru/product/cosori-aerogril-caf-p585s-aeu-temno-seryy-6760999253/"
-      ],
-      {
-        "price": 16308.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "P585S",
-        "https://www.ozon.ru/product/cosori-aerogril-caf-p585s-aeu-temno-seryy-6791203015/"
-      ],
-      {
-        "price": 16308.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "P585S",
-        "https://www.ozon.ru/product/cosori-aerogril-caf-p585s-aeu-temno-seryy-6791411203/"
-      ],
-      {
-        "price": 16308.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "P585S",
-        "https://www.ozon.ru/product/cosori-aerogril-caf-p585s-weu-belyy-prozrachnyy-6753424908/"
-      ],
-      {
-        "price": 14505.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "P585S",
-        "https://www.ozon.ru/product/cosori-aerogril-caf-p585s-weu-belyy-prozrachnyy-6753436704/"
-      ],
-      {
-        "price": 14505.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "P585S",
-        "https://www.ozon.ru/product/cosori-aerogril-caf-p585s-weu-belyy-prozrachnyy-6809250578/"
-      ],
-      {
-        "price": 28090.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "P585S",
-        "https://www.ozon.ru/product/cosori-aerogril-caf-p585s-weu-belyy-prozrachnyy-6814282139/"
-      ],
-      {
-        "price": 28090.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "P585S",
-        "https://www.ozon.ru/product/cosori-aerogril-caf-p585s-weu-belyy-prozrachnyy-6814322402/"
-      ],
-      {
-        "price": 28090.0,
-        "shop": "COSORI OFFICIAL - официальный магазин"
-      }
-    ],
-    [
-      [
-        "Ozon",
-        "P585S",
-        "https://www.ozon.ru/product/cosori-aerogril-dual-blaze-caf-p585s-aerogril-6-4l-360-nagrev-bez-masla-s-360-thermoiq-temno-seryy-3457112687/"
-      ],
-      {
-        "price": 13733.0,
-        "shop": "COSORI-Official-Online"
       }
     ],
     [
@@ -650,7 +375,7 @@
         "https://www.ozon.ru/product/cosori-aerogril-caf-tf102s-auk-chernyy-6023870795/"
       ],
       {
-        "price": 52760.0,
+        "price": 52698.0,
         "shop": "BAM!"
       }
     ],
@@ -661,7 +386,7 @@
         "https://www.ozon.ru/product/cosori-aerogril-sicak-hava-fritozu-xxl-197338380-serebristyy-4671168690/"
       ],
       {
-        "price": 11707.0,
+        "price": 11627.0,
         "shop": "BOW STORE"
       }
     ],
@@ -672,8 +397,19 @@
         "https://market.yandex.ru/card/aerogril-cosori-cp158-af-chernyy/228826871738601472"
       ],
       {
-        "price": 10990.0,
+        "price": 9990.0,
         "shop": "Federal Express"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "CP158",
+        "https://market.yandex.ru/card/aerogril-cosori-cp158-dlya-doma-russkaya-versiya-55-l-11-programm-keramicheskoye-pokrytiye-bez-pfas/258868374023831553"
+      ],
+      {
+        "price": 31195.0,
+        "shop": "Hanxu"
       }
     ],
     [
@@ -683,19 +419,30 @@
         "https://market.yandex.ru/card/aerogril-dlya-doma-cosori-cp158-af-55-l-multifunktsionalnyy-aerogril-bystraya-gotovka-belyy/4824540195"
       ],
       {
-        "price": 11073.0,
+        "price": 14755.0,
         "shop": "WISE MALL"
       }
     ],
     [
       [
         "Yandex Market",
-        "DC112",
-        "https://market.yandex.ru/card/aerogril-cosori-air-fryer-turbotower-pro-caf-dc112-aeu-108l-dark-grey/6265854069"
+        "CP158",
+        "https://market.yandex.ru/card/cosori-aerogril-cp158-af-55l-1700vt-bez-masla-dlya-zdorovogo-pitaniya-belyy/246976386269839360"
       ],
       {
-        "price": 81846.0,
-        "shop": "yuchenglong"
+        "price": 37924.0,
+        "shop": "Тихий Блик"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "CP158",
+        "https://market.yandex.ru/card/cosori-aerogril-cp158-af-55l-1700vt-bez-masla-dlya-zdorovogo-pitaniya-belyy/5745498080"
+      ],
+      {
+        "price": 19576.0,
+        "shop": "Тихий Блик"
       }
     ],
     [
@@ -705,8 +452,30 @@
         "https://market.yandex.ru/card/aerogril-cosori-caf-dc112-chernyy/228836468352290816"
       ],
       {
-        "price": 28990.0,
+        "price": 28991.0,
         "shop": "Federal Express"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "DC112",
+        "https://market.yandex.ru/card/aerogril-cosori-dc112-russkaya-versiya-2-chashi-2-tena-keramicheskoye-pokrytiye-bez-pfas/258868382005661696"
+      ],
+      {
+        "price": 76545.0,
+        "shop": "Hanxu"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "DC112",
+        "https://market.yandex.ru/card/aerogril-cosori-turbo-tower-pro-air-fryer-caf-dc112-dvoynaya-korzina-108-l-2630-vt-frityurnitsa-bez-masla-chernyy/6184008794"
+      ],
+      {
+        "price": 28889.0,
+        "shop": "Супер-центр"
       }
     ],
     [
@@ -716,7 +485,7 @@
         "https://market.yandex.ru/card/aerogril-dvukhkamernyy-cosori-turbo-tower-pro-caf-dc112-108-l-2630-vt-chernyybronza/5297193605"
       ],
       {
-        "price": 28553.0,
+        "price": 39223.0,
         "shop": "WISE MALL"
       }
     ],
@@ -727,7 +496,7 @@
         "https://market.yandex.ru/card/cosori-aerogril-turbo-tower-pro-smart-caf-dc113s-108-l-aerogril-s-dvumya-chashami-7-funktsiy-chernyy/4934799952"
       ],
       {
-        "price": 23898.0,
+        "price": 32829.0,
         "shop": "WISE MALL"
       }
     ],
@@ -738,30 +507,8 @@
         "https://market.yandex.ru/card/cosori-aerogril-turbo-tower-pro-smart-caf-dc113s-108-l-aerogril-s-dvumya-chashami-7-funktsiy-chernyy/6184008405"
       ],
       {
-        "price": 25302.0,
-        "shop": "WISE MALL"
-      }
-    ],
-    [
-      [
-        "Yandex Market",
-        "DC601",
-        "https://market.yandex.ru/card/aerogril-cosori-caf-dc601-9-v-1-bez-masla-6-l-frityurnitsa-bez-masla-1725-vt-sensornoye-upravleniye-dlya-doma/6064165737"
-      ],
-      {
-        "price": 26871.0,
-        "shop": "AEMlu"
-      }
-    ],
-    [
-      [
-        "Yandex Market",
-        "DC601",
-        "https://market.yandex.ru/card/cosori-aerogril-caf-dc601-6l1700vt-sensornyy-ekran-frityurnitsa-bez-masla-air-fryer-chernyy/232433903766683649"
-      ],
-      {
-        "price": 37864.0,
-        "shop": "huanqiumaoyi"
+        "price": 25349.0,
+        "shop": "Супер-центр"
       }
     ],
     [
@@ -771,41 +518,19 @@
         "https://market.yandex.ru/card/cosori-aerogril-elektricheskiy-turboblaze-caf-dc601-6-l-keramicheskoye-pokrytiye/253938757647114241"
       ],
       {
-        "price": 44124.0,
-        "shop": "taiyongli"
-      }
-    ],
-    [
-      [
-        "Yandex Market",
-        "DC601",
-        "https://market.yandex.ru/card/cosori-aerogril-elektricheskiy-turboblaze-caf-dc601-6-l-keramicheskoye-pokrytiye/258868375630352386"
-      ],
-      {
-        "price": 40217.0,
-        "shop": "taiyongli"
-      }
-    ],
-    [
-      [
-        "Yandex Market",
-        "DC601",
-        "https://market.yandex.ru/card/cosori-aerogril-elektricheskiy-turboblaze-caf-dc601-6-l-keramicheskoye-pokrytiye/262985829352689665"
-      ],
-      {
-        "price": 32416.0,
-        "shop": "taiyongli"
+        "price": 44236.0,
+        "shop": "suoxiang"
       }
     ],
     [
       [
         "Yandex Market",
         "Dual Blaze",
-        "https://market.yandex.ru/card/aerogril-2-tena-cosori-dual-blaze-air-fryer-64-l-keramicheskaya-chasha/262985822025256960"
+        "https://market.yandex.ru/card/aerogril-cosori-dual-blaze-smart-air-fryer-64l-caf-p585s-weu-white-ceramic/6236633336"
       ],
       {
-        "price": 39414.0,
-        "shop": "taiyongli"
+        "price": 21107.0,
+        "shop": "COSORI"
       }
     ],
     [
@@ -815,8 +540,19 @@
         "https://market.yandex.ru/card/aerogril-cosori-caf-l501-47-l-s-sensornym-displeyem-7-v-1-aerogril-elektricheskiy-dlya-doma/4824540196"
       ],
       {
-        "price": 6981.0,
+        "price": 9590.0,
         "shop": "WISE MALL"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "L501",
+        "https://market.yandex.ru/card/cosori-aerogril-caf-l501-47-l-7-v-1-bez-masla-do--85-zhira-dlya-1-4-chelovek-chernyyotlichnoye-sostoyaniye/254175611667357696"
+      ],
+      {
+        "price": 6458.0,
+        "shop": "WISE MALL GLOBAL"
       }
     ],
     [
@@ -826,7 +562,7 @@
         "https://market.yandex.ru/card/cosori-aerogril-caf-l501-seryy/4854226083"
       ],
       {
-        "price": 12695.0,
+        "price": 12694.0,
         "shop": "At your service"
       }
     ],
@@ -837,8 +573,19 @@
         "https://market.yandex.ru/card/aerogril-elektricheskiy-cosori-caf-p585sto-zhe-chto-i-caf-p583s-64-l-wi-fi-multifunktsionalnyy-aerogril/4824546722"
       ],
       {
-        "price": 13874.0,
+        "price": 19058.0,
         "shop": "WISE MALL"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "P585S",
+        "https://market.yandex.ru/card/aerogril-elektricheskiy-cosori-caf-p585sto-zhe-chto-i-caf-p583s-64-l-wi-fi-multifunktsionalnyy-aerogril/6183978254"
+      ],
+      {
+        "price": 14984.0,
+        "shop": "Супер-центр"
       }
     ],
     [
@@ -848,30 +595,19 @@
         "https://market.yandex.ru/card/aerogril-dlya-doma-cosori-caf-p652-12-v-1-s-displeyem-multifunktsionalnyy-aerogril-62-l/4824540192"
       ],
       {
-        "price": 9219.0,
+        "price": 12283.0,
         "shop": "WISE MALL"
       }
     ],
     [
       [
         "Yandex Market",
-        "R901",
-        "https://market.yandex.ru/card/aerogril-cosori-caf-r901-85-l-aerogril-s-dvumya-chashami-6-v-1-s-displeyem-bolshoy-aerogril-dlya-semi/6064165739"
+        "Turbo Blaze",
+        "https://market.yandex.ru/card/aerogril-cosori-turbo-blaze-air-belyy-6-litrov-keramika-dc---motor/249114312940412928"
       ],
       {
-        "price": 34093.0,
-        "shop": "AEMlu"
-      }
-    ],
-    [
-      [
-        "Yandex Market",
-        "TF102S",
-        "https://market.yandex.ru/card/aerogril-cosori-dual-blaze-twin-fry-caf-tf102s-10l-moshchnost-2800-vt/4824540194"
-      ],
-      {
-        "price": 21893.0,
-        "shop": "WISE MALL"
+        "price": 44138.0,
+        "shop": "xukunming"
       }
     ],
     [
@@ -881,19 +617,30 @@
         "https://market.yandex.ru/card/aerogril-cosori-turbo-blaze-belyy-6-litrov-keramicheskaya-chasha/248458448067809280"
       ],
       {
-        "price": 44859.0,
-        "shop": "Qiaomao"
+        "price": 44953.0,
+        "shop": "qian xiaoying"
       }
     ],
     [
       [
         "Yandex Market",
         "Turbo Blaze",
-        "https://market.yandex.ru/card/aerogril-cosori-turbo-blaze-belyy-6-litrov-keramicheskaya-chasha/6189199022"
+        "https://market.yandex.ru/card/aerogril-cosori-turbo-blaze-belyy-6-litrov-keramicheskaya-chasha/258868374858268672"
       ],
       {
-        "price": 47725.0,
-        "shop": "Qiaomao"
+        "price": 40332.0,
+        "shop": "qian xiaoying"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "Turbo Blaze",
+        "https://market.yandex.ru/card/aerogril-cosori-turbo-blaze-seryy-6-litrov-keramicheskaya-chasha/258868375282106368"
+      ],
+      {
+        "price": 40000.0,
+        "shop": "yuchenglong"
       }
     ],
     [
@@ -903,8 +650,19 @@
         "https://market.yandex.ru/card/aerogril-cosori-turbo-blaze-seryy-6-litrov-keramicheskaya-chasha/6265854139"
       ],
       {
-        "price": 44178.0,
+        "price": 44288.0,
         "shop": "yuchenglong"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "Turbo Tower Pro",
+        "https://market.yandex.ru/card/aerogril-cosori-air-fryer-turbotower-pro-108l-3-tena-2-chashi-keramika/258868380978094080"
+      ],
+      {
+        "price": 73445.0,
+        "shop": "Hanxu"
       }
     ],
     [
@@ -914,7 +672,7 @@
         "https://market.yandex.ru/card/cosori-aerogril-lite-smart-38-lt-seryy/4863733027"
       ],
       {
-        "price": 10850.0,
+        "price": 10848.0,
         "shop": "At your service"
       }
     ]
