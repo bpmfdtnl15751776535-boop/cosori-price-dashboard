@@ -1,9 +1,9 @@
 {
   "date": "2026-12-30",
-  "at": "2026-12-30T11:38:03",
+  "at": "2026-12-30T15:52:33",
   "pushed": true,
   "changed": true,
-  "count": 81,
+  "count": 76,
   "prices": [
     [
       [
@@ -581,33 +581,11 @@
       [
         "Yandex Market",
         "CP158",
-        "https://market.yandex.ru/card/aerogril-cosori-air-fryer-cp158-af-55l-black/6183911525"
-      ],
-      {
-        "price": 11191.0,
-        "shop": "Супер-центр"
-      }
-    ],
-    [
-      [
-        "Yandex Market",
-        "CP158",
         "https://market.yandex.ru/card/aerogril-cosori-cp158-af-chernyy/228826871738601472"
       ],
       {
         "price": 10990.0,
         "shop": "Federal Express"
-      }
-    ],
-    [
-      [
-        "Yandex Market",
-        "CP158",
-        "https://market.yandex.ru/card/aerogril-cosori-cp158-dlya-doma-russkaya-versiya-55-l-11-programm-keramicheskoye-pokrytiye-bez-pfas/258868374023831553"
-      ],
-      {
-        "price": 31195.0,
-        "shop": "Hanxu"
       }
     ],
     [
@@ -624,23 +602,12 @@
     [
       [
         "Yandex Market",
-        "CP158",
-        "https://market.yandex.ru/card/cosori-aerogril-cp158-af-55l-1700vt-bez-masla-dlya-zdorovogo-pitaniya-belyy/246976386269839360"
+        "DC112",
+        "https://market.yandex.ru/card/aerogril-cosori-air-fryer-turbotower-pro-caf-dc112-aeu-108l-dark-grey/6265854069"
       ],
       {
-        "price": 37924.0,
-        "shop": "Тихий Блик"
-      }
-    ],
-    [
-      [
-        "Yandex Market",
-        "CP158",
-        "https://market.yandex.ru/card/cosori-aerogril-cp158-af-55l-1700vt-bez-masla-dlya-zdorovogo-pitaniya-belyy/5745498080"
-      ],
-      {
-        "price": 19576.0,
-        "shop": "Яндекс Маркет / 第三方卖家"
+        "price": 82054.0,
+        "shop": "yuchenglong"
       }
     ],
     [
@@ -658,22 +625,11 @@
       [
         "Yandex Market",
         "DC112",
-        "https://market.yandex.ru/card/aerogril-cosori-dc112-russkaya-versiya-2-chashi-2-tena-keramicheskoye-pokrytiye-bez-pfas/258868382005661696"
+        "https://market.yandex.ru/card/aerogril-cosori-dc112-russkaya-versiya-2-chashi-2-tena-keramicheskoye-pokrytiye-bez-pfas/260315362628177920"
       ],
       {
-        "price": 76545.0,
-        "shop": "Hanxu"
-      }
-    ],
-    [
-      [
-        "Yandex Market",
-        "DC112",
-        "https://market.yandex.ru/card/aerogril-cosori-turbo-tower-pro-air-fryer-caf-dc112-dvoynaya-korzina-108-l-2630-vt-frityurnitsa-bez-masla-chernyy/6184008794"
-      ],
-      {
-        "price": 28889.0,
-        "shop": "Супер-центр"
+        "price": 88208.0,
+        "shop": "huanqiumaoyi"
       }
     ],
     [
@@ -683,7 +639,7 @@
         "https://market.yandex.ru/card/aerogril-dvukhkamernyy-cosori-turbo-tower-pro-caf-dc112-108-l-2630-vt-chernyybronza/5297193605"
       ],
       {
-        "price": 39223.0,
+        "price": 29755.0,
         "shop": "WISE MALL"
       }
     ],
@@ -694,7 +650,7 @@
         "https://market.yandex.ru/card/cosori-aerogril-turbo-tower-pro-smart-caf-dc113s-108-l-aerogril-s-dvumya-chashami-7-funktsiy-chernyy/4934799952"
       ],
       {
-        "price": 32829.0,
+        "price": 28526.0,
         "shop": "WISE MALL"
       }
     ],
@@ -705,7 +661,7 @@
         "https://market.yandex.ru/card/cosori-aerogril-turbo-tower-pro-smart-caf-dc113s-108-l-aerogril-s-dvumya-chashami-7-funktsiy-chernyy/6184008405"
       ],
       {
-        "price": 25349.0,
+        "price": 23182.0,
         "shop": "Супер-центр"
       }
     ],
@@ -713,33 +669,33 @@
       [
         "Yandex Market",
         "DC601",
-        "https://market.yandex.ru/card/aerogril-cosori-caf-dc601-9-v-1-bez-masla-6-l-frityurnitsa-bez-masla-1725-vt-bystraya-gotovka/6183787280"
+        "https://market.yandex.ru/card/cosori-aerogril-caf-dc601-6l1700vt-sensornyy-ekran-frityurnitsa-bez-masla-air-fryer-chernyy/232433903766683649"
       ],
       {
-        "price": 15545.0,
-        "shop": "Супер-центр"
+        "price": 37852.0,
+        "shop": "huanqiumaoyi"
       }
     ],
     [
       [
         "Yandex Market",
         "DC601",
-        "https://market.yandex.ru/card/cosori-aerogril-elektricheskiy-turboblaze-caf-dc601-6-l-keramicheskoye-pokrytiye/253938757647114241"
+        "https://market.yandex.ru/card/cosori-aerogril-elektricheskiy-turboblaze-caf-dc601-6-l-keramicheskoye-pokrytiye/262985829352689665"
       ],
       {
-        "price": 44236.0,
-        "shop": "suoxiang"
+        "price": 32480.0,
+        "shop": "taiyongli"
       }
     ],
     [
       [
         "Yandex Market",
         "Dual Blaze",
-        "https://market.yandex.ru/card/aerogril-cosori-dual-blaze-smart-air-fryer-64l-caf-p585s-weu-white-ceramic/6236633336"
+        "https://market.yandex.ru/card/aerogril-2-tena-cosori-dual-blaze-air-fryer-64-l-keramicheskaya-chasha/262985822025256960"
       ],
       {
-        "price": 21107.0,
-        "shop": "COSORI"
+        "price": 38924.0,
+        "shop": "taiyongli"
       }
     ],
     [
@@ -757,11 +713,11 @@
       [
         "Yandex Market",
         "L501",
-        "https://market.yandex.ru/card/cosori-aerogril-caf-l501-47-l-7-v-1-bez-masla-do--85-zhira-dlya-1-4-chelovek-chernyyotlichnoye-sostoyaniye/254175611667357696"
+        "https://market.yandex.ru/card/aerogril-cosori-caf-l501-pro-le-47-l-1500-vt-30230c-tikhaya-rabota/6183787279"
       ],
       {
-        "price": 6458.0,
-        "shop": "WISE MALL GLOBAL"
+        "price": 8667.0,
+        "shop": "WISE MALL"
       }
     ],
     [
@@ -779,22 +735,22 @@
       [
         "Yandex Market",
         "P585S",
-        "https://market.yandex.ru/card/aerogril-elektricheskiy-cosori-caf-p585sto-zhe-chto-i-caf-p583s-64-l-wi-fi-multifunktsionalnyy-aerogril/4824546722"
+        "https://market.yandex.ru/card/aerogril-cosori-caf-p585s-eu-sensornoye-upravleniye-12-rezhimov-bez-masla/6064165744"
       ],
       {
-        "price": 19058.0,
-        "shop": "WISE MALL"
+        "price": 35612.0,
+        "shop": "AEMlu"
       }
     ],
     [
       [
         "Yandex Market",
         "P585S",
-        "https://market.yandex.ru/card/aerogril-elektricheskiy-cosori-caf-p585sto-zhe-chto-i-caf-p583s-64-l-wi-fi-multifunktsionalnyy-aerogril/6183978254"
+        "https://market.yandex.ru/card/aerogril-elektricheskiy-cosori-caf-p585sto-zhe-chto-i-caf-p583s-64-l-wi-fi-multifunktsionalnyy-aerogril/4824546722"
       ],
       {
-        "price": 14984.0,
-        "shop": "Супер-центр"
+        "price": 15984.0,
+        "shop": "WISE MALL"
       }
     ],
     [
@@ -811,11 +767,33 @@
     [
       [
         "Yandex Market",
+        "R901",
+        "https://market.yandex.ru/card/aerogril-cosori-caf-r901-85-l-aerogril-s-dvumya-chashami-6-v-1-s-displeyem-bolshoy-aerogril-dlya-semi/6064165739"
+      ],
+      {
+        "price": 34178.0,
+        "shop": "AEMlu"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
+        "TF101SW",
+        "https://market.yandex.ru/card/cosori-aerogril-caftf101sweur-belyy/5252768160"
+      ],
+      {
+        "price": 54757.0,
+        "shop": "shanye"
+      }
+    ],
+    [
+      [
+        "Yandex Market",
         "TF102S",
         "https://market.yandex.ru/card/aerogril-cosori-dual-blaze-twin-fry-caf-tf102s-10l-moshchnost-2800-vt/6183979174"
       ],
       {
-        "price": 24795.0,
+        "price": 21437.0,
         "shop": "Супер-центр"
       }
     ],
@@ -823,44 +801,11 @@
       [
         "Yandex Market",
         "Turbo Blaze",
-        "https://market.yandex.ru/card/aerogril-cosori-turbo-blaze-air-belyy-6-litrov-keramika-dc---motor/249114312940412928"
+        "https://market.yandex.ru/card/aerogril-cosori-turbo-blaze-belyy-6-litrov-keramicheskaya-chasha/6189199022"
       ],
       {
-        "price": 44138.0,
-        "shop": "xukunming"
-      }
-    ],
-    [
-      [
-        "Yandex Market",
-        "Turbo Blaze",
-        "https://market.yandex.ru/card/aerogril-cosori-turbo-blaze-belyy-6-litrov-keramicheskaya-chasha/248458448067809280"
-      ],
-      {
-        "price": 44953.0,
-        "shop": "qian xiaoying"
-      }
-    ],
-    [
-      [
-        "Yandex Market",
-        "Turbo Blaze",
-        "https://market.yandex.ru/card/aerogril-cosori-turbo-blaze-belyy-6-litrov-keramicheskaya-chasha/258868374858268672"
-      ],
-      {
-        "price": 40332.0,
-        "shop": "qian xiaoying"
-      }
-    ],
-    [
-      [
-        "Yandex Market",
-        "Turbo Blaze",
-        "https://market.yandex.ru/card/aerogril-cosori-turbo-blaze-seryy-6-litrov-keramicheskaya-chasha/258868375282106368"
-      ],
-      {
-        "price": 40000.0,
-        "shop": "yuchenglong"
+        "price": 47725.0,
+        "shop": "Qiaomao"
       }
     ],
     [
@@ -893,7 +838,7 @@
       ],
       {
         "price": 10848.0,
-        "shop": "At your service"
+        "shop": "Яндекс 商家 215303119"
       }
     ]
   ]
