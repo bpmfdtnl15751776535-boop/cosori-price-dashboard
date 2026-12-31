@@ -1,11 +1,7 @@
 name: COSORI 价格看板自动采集与推送
 
-# 北京时间 11:00 / 16:00（UTC 03:00 / 08:00）
-# 云端全自动运行，不依赖本地电脑开机；状态文件保存在仓库中供变动守卫比对。
+# 定时 cron 已移除，仅保留 workflow_dispatch 手动触发；看板由本机 Muse 完成标记接力更新。
 on:
-  schedule:
-    - cron: '0 3 * * *'
-    - cron: '0 8 * * *'
   workflow_dispatch:
     inputs:
       push_card:
