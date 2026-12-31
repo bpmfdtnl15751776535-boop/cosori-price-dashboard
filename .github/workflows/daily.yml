@@ -53,27 +53,41 @@ jobs:
       - name: 本机当日 WB/YM 补位（云端 WB 被反爬拦截时）
         run: |
           python - <<'PY'
-          import json, os, shutil
+          import json, os
           from datetime import datetime, timezone, timedelta
           d = json.load(open('data/wb_ym_latest.json', encoding='utf-8'))
           items = d.get('products', []) if isinstance(d, dict) else d
-          wb = [p for p in items if p.get('platform_cn') == 'Wildberries' and p.get('status') == 'ok']
-          if len(wb) >= 5:
-              print(f'云端 WB 正常（{len(wb)} 条），无需补位')
+          bj = timezone(timedelta(hours=8))
+          def real_ok(items, plat):
+              return [p for p in items if p.get('platform_cn') == plat
+                      and p.get('status') == 'ok'
+                      and '历史数据' not in str(p.get('note', ''))]
+          wb = real_ok(items, 'Wildberries')
+          ym = real_ok(items, 'Yandex Market')
+          path = 'data/wb_ym_local.json'
+          if not os.path.exists(path):
+              print(f'无本机补位数据（云端实时 WB {len(wb)} / YM {len(ym)}）')
           else:
-              path = 'data/wb_ym_local.json'
-              if not os.path.exists(path):
-                  print('无本机补位数据')
+              loc = json.load(open(path, encoding='utf-8'))
+              iso = loc.get('generated_iso', '')
+              day = datetime.fromisoformat(iso.replace('Z', '+00:00')).astimezone(bj).date() if iso else None
+              if day != datetime.now(bj).date():
+                  print(f'本机补位数据非当日（{day}），跳过')
               else:
-                  loc = json.load(open(path, encoding='utf-8'))
-                  iso = loc.get('generated_iso', '')
-                  bj = timezone(timedelta(hours=8))
-                  day = datetime.fromisoformat(iso.replace('Z', '+00:00')).astimezone(bj).date() if iso else None
-                  if day != datetime.now(bj).date():
-                      print(f'本机补位数据非当日（{day}），跳过')
+                  loc_items = loc.get('products', [])
+                  loc_wb, loc_ym = real_ok(loc_items, 'Wildberries'), real_ok(loc_items, 'Yandex Market')
+                  need_wb, need_ym = len(wb) < 5, len(ym) < 5
+                  if need_wb or need_ym:
+                      keep = [p for p in items
+                              if not (need_wb and p.get('platform_cn') == 'Wildberries')
+                              and not (need_ym and p.get('platform_cn') == 'Yandex Market')]
+                      new = keep + (loc_wb if need_wb else []) + (loc_ym if need_ym else [])
+                      d['products'] = new
+                      d['count'] = len(new)
+                      json.dump(d, open('data/wb_ym_latest.json', 'w', encoding='utf-8'), ensure_ascii=False)
+                      print(f'已用本机当日数据补位：WB {len(loc_wb) if need_wb else 0} / YM {len(loc_ym) if need_ym else 0}')
                   else:
-                      shutil.copy2(path, 'data/wb_ym_latest.json')
-                      print(f'已用本机当日补位数据覆盖：{len(loc.get("products", []))} 条')
+                      print(f'云端 WB/YM 实时正常（WB {len(wb)} / YM {len(ym)}），无需补位')
           PY
 
       - name: 采集完整性闸门（不足则不生成不推送）
